@@ -1,0 +1,1234 @@
+
+%% bare_jrnl_transmag.tex
+%% V1.4b
+%% 2015/08/26
+%% by Michael Shell
+%% see http://www.michaelshell.org/
+%% for current contact information.
+%%
+%% This is a skeleton file demonstrating the use of IEEEtran.cls
+%% (requires IEEEtran.cls version 1.8b or later) with an IEEE 
+%% Transactions on Magnetics journal paper.
+%%
+%% Support sites:
+%% http://www.michaelshell.org/tex/ieeetran/
+%% http://www.ctan.org/pkg/ieeetran
+%% and
+%% http://www.ieee.org/
+
+%%*************************************************************************
+%% Legal Notice:
+%% This code is offered as-is without any warranty either expressed or
+%% implied; without even the implied warranty of MERCHANTABILITY or
+%% FITNESS FOR A PARTICULAR PURPOSE! 
+%% User assumes all risk.
+%% In no event shall the IEEE or any contributor to this code be liable for
+%% any damages or losses, including, but not limited to, incidental,
+%% consequential, or any other damages, resulting from the use or misuse
+%% of any information contained here.
+%%
+%% All comments are the opinions of their respective authors and are not
+%% necessarily endorsed by the IEEE.
+%%
+%% This work is distributed under the LaTeX Project Public License (LPPL)
+%% ( http://www.latex-project.org/ ) version 1.3, and may be freely used,
+%% distributed and modified. A copy of the LPPL, version 1.3, is included
+%% in the base LaTeX documentation of all distributions of LaTeX released
+%% 2003/12/01 or later.
+%% Retain all contribution notices and credits.
+%% ** Modified files should be clearly indicated as such, including  **
+%% ** renaming them and changing author support contact information. **
+%%*************************************************************************
+
+
+% *** Authors should verify (and, if needed, correct) their LaTeX system  ***
+% *** with the testflow diagnostic prior to trusting their LaTeX platform ***
+% *** with production work. The IEEE's font choices and paper sizes can   ***
+% *** trigger bugs that do not appear when using other class files.       ***                          ***
+% The testflow support page is at:
+% http://www.michaelshell.org/tex/testflow/
+
+
+
+\documentclass[journal,transmag]{IEEEtran}
+%
+% If IEEEtran.cls has not been installed into the LaTeX system files,
+% manually specify the path to it like:
+% \documentclass[journal]{../sty/IEEEtran}
+
+
+
+
+
+% Some very useful LaTeX packages include:
+% (uncomment the ones you want to load)
+
+
+% *** MISC UTILITY PACKAGES ***
+%
+%\usepackage{ifpdf}
+% Heiko Oberdiek's ifpdf.sty is very useful if you need conditional
+% compilation based on whether the output is pdf or dvi.
+% usage:
+% \ifpdf
+%   % pdf code
+% \else
+%   % dvi code
+% \fi
+% The latest version of ifpdf.sty can be obtained from:
+% http://www.ctan.org/pkg/ifpdf
+% Also, note that IEEEtran.cls V1.7 and later provides a builtin
+% \ifCLASSINFOpdf conditional that works the same way.
+% When switching from latex to pdflatex and vice-versa, the compiler may
+% have to be run twice to clear warning/error messages.
+
+
+
+
+
+
+% *** CITATION PACKAGES ***
+%
+\usepackage{cite}
+% cite.sty was written by Donald Arseneau
+% V1.6 and later of IEEEtran pre-defines the format of the cite.sty package
+% \cite{} output to follow that of the IEEE. Loading the cite package will
+% result in citation numbers being automatically sorted and properly
+% "compressed/ranged". e.g., [1], [9], [2], [7], [5], [6] without using
+% cite.sty will become [1], [2], [5]--[7], [9] using cite.sty. cite.sty's
+% \cite will automatically add leading space, if needed. Use cite.sty's
+% noadjust option (cite.sty V3.8 and later) if you want to turn this off
+% such as if a citation ever needs to be enclosed in parenthesis.
+% cite.sty is already installed on most LaTeX systems. Be sure and use
+% version 5.0 (2009-03-20) and later if using hyperref.sty.
+% The latest version can be obtained at:
+% http://www.ctan.org/pkg/cite
+% The documentation is contained in the cite.sty file itself.
+
+
+
+
+
+
+% *** GRAPHICS RELATED PACKAGES ***
+%
+\ifCLASSINFOpdf
+  \usepackage[pdftex]{graphicx}
+  % declare the path(s) where your graphic files are
+  \graphicspath{{figures/}}
+  % and their extensions so you won't have to specify these with
+  % every instance of \includegraphics
+  % \DeclareGraphicsExtensions{.pdf,.jpeg,.png}
+\else
+  % or other class option (dvipsone, dvipdf, if not using dvips). graphicx
+  % will default to the driver specified in the system graphics.cfg if no
+  % driver is specified.
+  % \usepackage[dvips]{graphicx}
+  % declare the path(s) where your graphic files are
+  % \graphicspath{{../eps/}}
+  % and their extensions so you won't have to specify these with
+  % every instance of \includegraphics
+  % \DeclareGraphicsExtensions{.eps}
+\fi
+% graphicx was written by David Carlisle and Sebastian Rahtz. It is
+% required if you want graphics, photos, etc. graphicx.sty is already
+% installed on most LaTeX systems. The latest version and documentation
+% can be obtained at: 
+% http://www.ctan.org/pkg/graphicx
+% Another good source of documentation is "Using Imported Graphics in
+% LaTeX2e" by Keith Reckdahl which can be found at:
+% http://www.ctan.org/pkg/epslatex
+%
+% latex, and pdflatex in dvi mode, support graphics in encapsulated
+% postscript (.eps) format. pdflatex in pdf mode supports graphics
+% in .pdf, .jpeg, .png and .mps (metapost) formats. Users should ensure
+% that all non-photo figures use a vector format (.eps, .pdf, .mps) and
+% not a bitmapped formats (.jpeg, .png). The IEEE frowns on bitmapped formats
+% which can result in "jaggedy"/blurry rendering of lines and letters as
+% well as large increases in file sizes.
+%
+% You can find documentation about the pdfTeX application at:
+% http://www.tug.org/applications/pdftex
+
+
+
+
+% *** MATH PACKAGES ***
+%
+\usepackage{amsmath}
+\usepackage{amssymb}
+% A popular package from the American Mathematical Society that provides
+% many useful and powerful commands for dealing with mathematics.
+%
+% Note that the amsmath package sets \interdisplaylinepenalty to 10000
+% thus preventing page breaks from occurring within multiline equations. Use:
+%\interdisplaylinepenalty=2500
+% after loading amsmath to restore such page breaks as IEEEtran.cls normally
+% does. amsmath.sty is already installed on most LaTeX systems. The latest
+% version and documentation can be obtained at:
+% http://www.ctan.org/pkg/amsmath
+
+
+
+
+
+% *** SPECIALIZED LIST PACKAGES ***
+%
+%\usepackage{algorithmic}
+% algorithmic.sty was written by Peter Williams and Rogerio Brito.
+% This package provides an algorithmic environment fo describing algorithms.
+% You can use the algorithmic environment in-text or within a figure
+% environment to provide for a floating algorithm. Do NOT use the algorithm
+% floating environment provided by algorithm.sty (by the same authors) or
+% algorithm2e.sty (by Christophe Fiorio) as the IEEE does not use dedicated
+% algorithm float types and packages that provide these will not provide
+% correct IEEE style captions. The latest version and documentation of
+% algorithmic.sty can be obtained at:
+% http://www.ctan.org/pkg/algorithms
+% Also of interest may be the (relatively newer and more customizable)
+% algorithmicx.sty package by Szasz Janos:
+% http://www.ctan.org/pkg/algorithmicx
+
+
+
+
+% *** ALIGNMENT PACKAGES ***
+%
+%\usepackage{array}
+% Frank Mittelbach's and David Carlisle's array.sty patches and improves
+% the standard LaTeX2e array and tabular environments to provide better
+% appearance and additional user controls. As the default LaTeX2e table
+% generation code is lacking to the point of almost being broken with
+% respect to the quality of the end results, all users are strongly
+% advised to use an enhanced (at the very least that provided by array.sty)
+% set of table tools. array.sty is already installed on most systems. The
+% latest version and documentation can be obtained at:
+% http://www.ctan.org/pkg/array
+
+
+% IEEEtran contains the IEEEeqnarray family of commands that can be used to
+% generate multiline equations as well as matrices, tables, etc., of high
+% quality.
+
+
+
+
+% *** SUBFIGURE PACKAGES ***
+%\ifCLASSOPTIONcompsoc
+%  \usepackage[caption=false,font=normalsize,labelfont=sf,textfont=sf]{subfig}
+%\else
+%  \usepackage[caption=false,font=footnotesize]{subfig}
+%\fi
+% subfig.sty, written by Steven Douglas Cochran, is the modern replacement
+% for subfigure.sty, the latter of which is no longer maintained and is
+% incompatible with some LaTeX packages including fixltx2e. However,
+% subfig.sty requires and automatically loads Axel Sommerfeldt's caption.sty
+% which will override IEEEtran.cls' handling of captions and this will result
+% in non-IEEE style figure/table captions. To prevent this problem, be sure
+% and invoke subfig.sty's "caption=false" package option (available since
+% subfig.sty version 1.3, 2005/06/28) as this is will preserve IEEEtran.cls
+% handling of captions.
+% Note that the Computer Society format requires a larger sans serif font
+% than the serif footnote size font used in traditional IEEE formatting
+% and thus the need to invoke different subfig.sty package options depending
+% on whether compsoc mode has been enabled.
+%
+% The latest version and documentation of subfig.sty can be obtained at:
+% http://www.ctan.org/pkg/subfig
+
+
+
+% *** FLOAT PACKAGES ***
+%
+%\usepackage{fixltx2e}
+% fixltx2e, the successor to the earlier fix2col.sty, was written by
+% Frank Mittelbach and David Carlisle. This package corrects a few problems
+% in the LaTeX2e kernel, the most notable of which is that in current
+% LaTeX2e releases, the ordering of single and double column floats is not
+% guaranteed to be preserved. Thus, an unpatched LaTeX2e can allow a
+% single column figure to be placed prior to an earlier double column
+% figure.
+% Be aware that LaTeX2e kernels dated 2015 and later have fixltx2e.sty's
+% corrections already built into the system in which case a warning will
+% be issued if an attempt is made to load fixltx2e.sty as it is no longer
+% needed.
+% The latest version and documentation can be found at:
+% http://www.ctan.org/pkg/fixltx2e
+
+
+%\usepackage{stfloats}
+% stfloats.sty was written by Sigitas Tolusis. This package gives LaTeX2e
+% the ability to do double column floats at the bottom of the page as well
+% as the top. (e.g., "\begin{figure*}[!b]" is not normally possible in
+% LaTeX2e). It also provides a command:
+%\fnbelowfloat
+% to enable the placement of footnotes below bottom floats (the standard
+% LaTeX2e kernel puts them above bottom floats). This is an invasive package
+% which rewrites many portions of the LaTeX2e float routines. It may not work
+% with other packages that modify the LaTeX2e float routines. The latest
+% version and documentation can be obtained at:
+% http://www.ctan.org/pkg/stfloats
+% Do not use the stfloats baselinefloat ability as the IEEE does not allow
+% \baselineskip to stretch. Authors submitting work to the IEEE should note
+% that the IEEE rarely uses double column equations and that authors should try
+% to avoid such use. Do not be tempted to use the cuted.sty or midfloat.sty
+% packages (also by Sigitas Tolusis) as the IEEE does not format its papers in
+% such ways.
+% Do not attempt to use stfloats with fixltx2e as they are incompatible.
+% Instead, use Morten Hogholm'a dblfloatfix which combines the features
+% of both fixltx2e and stfloats:
+%
+% \usepackage{dblfloatfix}
+% The latest version can be found at:
+% http://www.ctan.org/pkg/dblfloatfix
+
+
+
+
+%\ifCLASSOPTIONcaptionsoff
+%  \usepackage[nomarkers]{endfloat}
+% \let\MYoriglatexcaption\caption
+% \renewcommand{\caption}[2][\relax]{\MYoriglatexcaption[#2]{#2}}
+%\fi
+% endfloat.sty was written by James Darrell McCauley, Jeff Goldberg and 
+% Axel Sommerfeldt. This package may be useful when used in conjunction with 
+% IEEEtran.cls'  captionsoff option. Some IEEE journals/societies require that
+% submissions have lists of figures/tables at the end of the paper and that
+% figures/tables without any captions are placed on a page by themselves at
+% the end of the document. If needed, the draftcls IEEEtran class option or
+% \CLASSINPUTbaselinestretch interface can be used to increase the line
+% spacing as well. Be sure and use the nomarkers option of endfloat to
+% prevent endfloat from "marking" where the figures would have been placed
+% in the text. The two hack lines of code above are a slight modification of
+% that suggested by in the endfloat docs (section 8.4.1) to ensure that
+% the full captions always appear in the list of figures/tables - even if
+% the user used the short optional argument of \caption[]{}.
+% IEEE papers do not typically make use of \caption[]'s optional argument,
+% so this should not be an issue. A similar trick can be used to disable
+% captions of packages such as subfig.sty that lack options to turn off
+% the subcaptions:
+% For subfig.sty:
+% \let\MYorigsubfloat\subfloat
+% \renewcommand{\subfloat}[2][\relax]{\MYorigsubfloat[]{#2}}
+% However, the above trick will not work if both optional arguments of
+% the \subfloat command are used. Furthermore, there needs to be a
+% description of each subfigure *somewhere* and endfloat does not add
+% subfigure captions to its list of figures. Thus, the best approach is to
+% avoid the use of subfigure captions (many IEEE journals avoid them anyway)
+% and instead reference/explain all the subfigures within the main caption.
+% The latest version of endfloat.sty and its documentation can obtained at:
+% http://www.ctan.org/pkg/endfloat
+%
+% The IEEEtran \ifCLASSOPTIONcaptionsoff conditional can also be used
+% later in the document, say, to conditionally put the References on a 
+% page by themselves.
+
+
+
+
+% *** PDF, URL AND HYPERLINK PACKAGES ***
+%
+%\usepackage{url}
+% url.sty was written by Donald Arseneau. It provides better support for
+% handling and breaking URLs. url.sty is already installed on most LaTeX
+% systems. The latest version and documentation can be obtained at:
+% http://www.ctan.org/pkg/url
+% Basically, \url{my_url_here}.
+
+% *** text color PACKAGES ***
+% 
+\usepackage{xcolor}
+% Revision key: green = added; orange = modified (2026-09-16).
+\definecolor{RevisionGreen}{HTML}{00864A}
+\definecolor{RevisionOrange}{HTML}{C56A00}
+
+
+% *** Do not adjust lengths that control margins, column widths, etc. ***
+% *** Do not use packages that alter fonts (such as pslatex).         ***
+% There should be no need to do such things with IEEEtran.cls V1.6 and later.
+% (Unless specifically asked to do so by the journal or conference you plan
+% to submit to, of course. )
+
+
+% correct bad hyphenation here
+\hyphenation{op-tical net-works semi-conduc-tor}
+
+
+\begin{document}
+%
+% paper title
+% Titles are generally capitalized except for words such as a, an, and, as,
+% at, but, by, for, in, nor, of, on, or, the, to and up, which are usually
+% not capitalized unless they are the first or last word of the title.
+% Linebreaks \\ can be used within to get better formatting as desired.
+% Do not put math or special symbols in the title.
+\title{Multi-Agent Q-Learning Dynamics in Asymmetric Multiplayer Trust Games on {\color{RevisionOrange}Hypergraphs}}
+
+
+
+% author names and affiliations
+% transmag papers use the long conference author name format.
+
+\author{\IEEEauthorblockN{Michael Shell\IEEEauthorrefmark{1},
+Homer Simpson\IEEEauthorrefmark{2},
+James Kirk\IEEEauthorrefmark{3}, 
+Montgomery Scott\IEEEauthorrefmark{3}, and
+Eldon Tyrell\IEEEauthorrefmark{4},~\IEEEmembership{Fellow,~IEEE}}
+\IEEEauthorblockA{\IEEEauthorrefmark{1}School of Electrical and Computer Engineering,
+Georgia Institute of Technology, Atlanta, GA 30332 USA}
+\IEEEauthorblockA{\IEEEauthorrefmark{2}Twentieth Century Fox, Springfield, USA}
+\IEEEauthorblockA{\IEEEauthorrefmark{3}Starfleet Academy, San Francisco, CA 96678 USA}
+\IEEEauthorblockA{\IEEEauthorrefmark{4}Tyrell Inc., 123 Replicant Street, Los Angeles, CA 90210 USA}% <-this % stops an unwanted space
+\thanks{Manuscript received December 1, 2012; revised August 26, 2015. 
+Corresponding author: M. Shell (email: http://www.michaelshell.org/contact.html).}}
+
+
+
+% The paper headers
+\markboth{Journal of \LaTeX\ Class Files,~Vol.~14, No.~8, August~2015}%
+{Shell \MakeLowercase{\textit{et al.}}: Bare Demo of IEEEtran.cls for IEEE Transactions on Magnetics Journals}
+% The only time the second header will appear is for the odd numbered pages
+% after the title page when using the twoside option.
+% 
+% *** Note that you probably will NOT want to include the author's ***
+% *** name in the headers of peer review papers.                   ***
+% You can use \ifCLASSOPTIONpeerreview for conditional compilation here if
+% you desire.
+
+
+
+
+% If you want to put a publisher's ID mark on the page you can do it like
+% this:
+%\IEEEpubid{0000--0000/00\$00.00~\copyright~2015 IEEE}
+% Remember, if you use this you must call \IEEEpubidadjcol in the second
+% column for its text to clear the IEEEpubid mark.
+
+
+
+% use for special paper notices
+%\IEEEspecialpapernotice{(Invited Paper)}
+
+
+% for Transactions on Magnetics papers, we must declare the abstract and
+% index terms PRIOR to the title within the \IEEEtitleabstractindextext
+% IEEEtran command as these need to go into the title area created by
+% \maketitle.
+% As a general rule, do not put math, special symbols or citations
+% in the abstract or keywords.
+\IEEEtitleabstractindextext{%
+\begin{abstract}
+The abstract goes here.
+\end{abstract}
+
+% Note that keywords are not normally used for peerreview papers.
+\begin{IEEEkeywords}
+IEEE, IEEEtran, IEEE Transactions on Magnetics, journal, \LaTeX, magnetics, paper, template.
+\end{IEEEkeywords}}
+
+
+
+% make the title area
+\maketitle
+
+
+% To allow for easy dual compilation without having to reenter the
+% abstract/keywords data, the \IEEEtitleabstractindextext text will
+% not be used in maketitle, but will appear (i.e., to be "transported")
+% here as \IEEEdisplaynontitleabstractindextext when the compsoc 
+% or transmag modes are not selected <OR> if conference mode is selected 
+% - because all conference papers position the abstract like regular
+% papers do.
+\IEEEdisplaynontitleabstractindextext
+% \IEEEdisplaynontitleabstractindextext has no effect when using
+% compsoc or transmag under a non-conference mode.
+
+
+
+
+
+
+
+% For peer review papers, you can put extra information on the cover
+% page as needed:
+% \ifCLASSOPTIONpeerreview
+% \begin{center} \bfseries EDICS Category: 3-BBND \end{center}
+% \fi
+%
+% For peerreview papers, this IEEEtran command inserts a page break and
+% creates the second title. It will be ignored for other modes.
+\IEEEpeerreviewmaketitle
+
+
+
+\section{Introduction}
+% The very first letter is a 2 line initial drop letter followed
+% by the rest of the first word in caps.
+% 
+% form to use if the first word consists of a single letter:
+% \IEEEPARstart{A}{demo} file is ....
+% 
+% form to use if you need the single drop letter followed by
+% normal text (unknown if ever used by the IEEE):
+% \IEEEPARstart{A}{}demo file is ....
+% 
+% Some journals put the first two words in caps:
+% \IEEEPARstart{T}{his demo} file is ....
+% 
+% Here we have the typical use of a "T" for an initial drop letter
+% and "HIS" in caps to complete the first word.
+\IEEEPARstart{T}{his} demo file is intended to serve as a ``starter file''
+for IEEE \textsc{Transactions on Magnetics} journal papers produced under \LaTeX\ using
+IEEEtran.cls version 1.8b and later.
+% You must have at least 2 lines in the paragraph with the drop letter
+% (should never be an issue)
+I wish you the best of success.
+
+\hfill mds
+ 
+\hfill August 26, 2015
+
+\subsection{Subsection Heading Here}
+Subsection text here.
+
+% needed in second column of first page if using \IEEEpubid
+%\IEEEpubidadjcol
+
+\subsubsection{Subsubsection Heading Here}
+Subsubsection text here.
+
+\section{Model and Preliminaries}
+\subsection{Asymmetric Multiplayer Trust Game}
+\label{subsec:asymmetric_mtg}
+
+We consider a population of $N$ agents partitioned as $\mathcal{V}=\mathcal{V}_{I}\mathbin{\dot{\cup}}\mathcal{V}_{T}$, where $\mathcal{V}_{I}$ contains $N_I$ investors, $\mathcal{V}_{T}$ contains $N_T$ trustees, and $N=N_I+N_T$. Let $R_i\in\{I,T\}$ denote the fixed role of agent $i$, which is retained throughout the learning process. The investor fraction is $\rho_{I}=N_{I}/N$, and the trustee fraction is $1-\rho_I$. {\color{RevisionOrange}
+Investors choose between investing and not investing, whereas trustees choose between trustworthy and untrustworthy behavior.
+} To avoid confusing action labels with role labels or the time index, the role-dependent action sets are $\mathcal{A}_{I}=\{\mathtt{in},\mathtt{no}\}$ and $\mathcal{A}_{T}=\{\mathtt{tr},\mathtt{un}\}$.
+
+Each one-shot game is played by a local group containing $g_{I}$ investors and $g_{T}$ trustees, where $g=g_I+g_T$, $1\leq g_I\leq N_I$, and $1\leq g_T\leq N_T$.
+Thus, $N_{I}$ and $N_{T}$ denote global population sizes, while $g_{I}$ and $g_{T}$ denote the role composition of a single interaction group; in general, $g<N$. The higher-order topology that determines which agents form each group is specified in Section~II-B. Within a group, let $c_{\mathrm{in}}\in\{0,\ldots,g_{I}\}$ be the number of investing investors and let $c_{\mathrm{tr}}\in\{0,\ldots,g_{T}\}$ be the number of trustworthy trustees.
+
+Following the asymmetric multiplayer trust game in~\cite{lim2024trust}, the roles are fixed and the two role classes use distinct action sets. We retain its nonlinear aggregation of investments but apply it at the local-group level. Specifically, the total value generated by $c_{\mathrm{in}}$ investments is
+\begin{equation}
+F_{w}(c_{\mathrm{in}})=
+\begin{cases}
+\dfrac{1-w^{c_{\mathrm{in}}}}{1-w}, & w>0,\; w\neq 1,\\[5pt]
+c_{\mathrm{in}}, & w=1,
+\end{cases}
+\label{eq:nonlinear_investment}
+\end{equation}
+where $F_{w}(0)=0$. The parameter $w$ controls the marginal value of an additional investment: $0<w<1$ gives diminishing returns, $w=1$ gives linear accumulation, and $w>1$ gives synergistic returns. This local payoff construction also makes the group size $g$ explicit, consistent with the use of a hyperedge as a group interaction in higher-order multi-agent learning models~\cite{shi2024hypergraph}.
+
+{\color{RevisionOrange}
+We use the baseline net-payoff convention of Lim and Masuda~\cite{lim2024trust}, without institutional incentives. The quantity $F_w(c_{\mathrm{in}})/g_T$ sets the payoff scale for each trustee, and $r\in(0,1)$ is the relative productivity of the prosocial strategies. An untrustworthy trustee receives this full payoff, whereas a trustworthy trustee receives $r$ times it. The investing investors collectively receive the same net gain as the trustworthy trustees collectively receive; each investing investor additionally incurs a loss of $1/g_T$ for each untrustworthy trustee. Thus, for $c_{\mathrm{in}}\geq1$, the one-game payoffs $\pi_a$ are
+}
+\begin{align}
+\pi_{\mathtt{in}}(c_{\mathrm{in}},c_{\mathrm{tr}})
+&=\frac{c_{\mathrm{tr}}}{g_{T}}
+\frac{rF_{w}(c_{\mathrm{in}})}{c_{\mathrm{in}}}
+-\left(1-\frac{c_{\mathrm{tr}}}{g_{T}}\right),
+\label{eq:invest_payoff}\\
+\pi_{\mathtt{no}}&=0,
+\label{eq:noinvest_payoff}\\
+\pi_{\mathtt{tr}}(c_{\mathrm{in}})
+&=\frac{r}{g_{T}}F_{w}(c_{\mathrm{in}}),
+\label{eq:trustworthy_payoff}\\
+\pi_{\mathtt{un}}(c_{\mathrm{in}})
+&=\frac{1}{g_{T}}F_{w}(c_{\mathrm{in}}).
+\label{eq:untrustworthy_payoff}
+\end{align}
+{\color{RevisionOrange}
+The first term in~\eqref{eq:invest_payoff} is the net gain from trustworthy interactions, and the second is the loss associated with untrustworthy interactions. These are game payoffs, not a budget-conserving split of a fixed monetary pool; $r$ is not a returned fraction. Equation~\eqref{eq:invest_payoff} is used only when the focal investor selects $\mathtt{in}$, so $c_{\mathrm{in}}\geq1$. When $c_{\mathrm{in}}=0$, the trustee payoffs are zero and no investing-investor payoff needs to be evaluated. For $g_I=g_T=1$, the net payoffs are $(r,r)$ for $(\mathtt{in},\mathtt{tr})$, $(-1,1)$ for $(\mathtt{in},\mathtt{un})$, and $(0,0)$ when the investor selects $\mathtt{no}$, recovering the two-player trust game.
+}
+
+The payoff dependence is intrinsically asymmetric. An investing investor is affected by both $c_{\mathrm{in}}$ and $c_{\mathrm{tr}}$, whereas either trustee payoff depends only on $c_{\mathrm{in}}$. This distinction is retained in the role-dependent local configurations and Q-value dynamics developed in Section~III.
+
+\subsection{Role-Aware Higher-Order Interactions on Hypergraphs}
+\label{subsec:role_aware_hypergraph}
+
+{\color{RevisionOrange}
+A hyperedge represents a joint interaction among all members of a local group, rather than a set of separate pairwise games. We use a fixed role-aware hypergraph $\mathcal H=(\mathcal V_I,\mathcal V_T,\mathcal E)$, where $\mathcal E=\{e_\ell\}_{\ell=1}^{L}$ and the role sets are disjoint. Each hyperedge contains distinct agents and represents one multiplayer trust game. Specifically,
+}
+\begin{equation*}
+e_{\ell}=\mathcal{I}_{\ell}\mathbin{\dot{\cup}}\mathcal{T}_{\ell},
+\qquad
+\mathcal{I}_{\ell}\subseteq\mathcal{V}_{I},\quad
+\mathcal{T}_{\ell}\subseteq\mathcal{V}_{T},
+\end{equation*}
+with the fixed role composition
+\begin{equation}
+|\mathcal{I}_{\ell}|=g_{I},\qquad
+|\mathcal{T}_{\ell}|=g_{T},\qquad
+|e_{\ell}|=g=g_{I}+g_{T},
+\quad \forall e_{\ell}\in\mathcal{E}.
+\label{eq:uniform_role_composition}
+\end{equation}
+Hence, $\mathcal{H}$ is $g$-uniform in edge size and is also uniform in role composition. This definition separates the global population sizes $(N_I,N_T)$ from the local group composition $(g_I,g_T)$ and does not require $g=N$.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{fig_role_aware_payoffs_review20260916.pdf}
+\caption{{\color{RevisionOrange}
+Role-aware group interactions and the net-payoff convention. (a) A complete example has $g_I=2$, $g_T=1$, $N_I=3$, $N_T=3$, and $L=3$. Each investor belongs to two hyperedges ($k_I=2$), and each trustee belongs to one ($k_T=1$); repeated labels identify the same agent. (b) Local strategy counts determine the payoff scale and the four action payoffs. Arrows denote functional dependence, not conservation of monetary transfers. The parameter $r$ is relative prosocial productivity. All hyperedges use the payoff map in~\eqref{eq:invest_payoff}--\eqref{eq:untrustworthy_payoff}.
+}}
+\label{fig:role_aware_hypergraph}
+\end{figure}
+
+As illustrated in Fig.~\ref{fig:role_aware_hypergraph}(a), higher-order overlap arises when one vertex belongs to several hyperedges; such overlap couples otherwise distinct local games through the action and learning state of the shared agent. The topology is represented by the incidence matrix $\mathbf{B}=[b_{i\ell}]\in\{0,1\}^{N\times L}$, whose entries are
+\begin{equation}
+b_{i\ell}=
+\begin{cases}
+1, & i\in e_{\ell},\\
+0, & i\notin e_{\ell}.
+\end{cases}
+\label{eq:incidence_matrix}
+\end{equation}
+The hyperdegree of agent $i$ is
+\begin{equation}
+d_i=\sum_{\ell=1}^{L}b_{i\ell},
+\label{eq:agent_hyperdegree}
+\end{equation}
+which equals the number of local games in which that agent participates.
+
+{\color{RevisionOrange}
+The theoretical development is restricted to role-regular hypergraphs: every investor has the same positive hyperdegree $k_I$, and every trustee has the same positive hyperdegree $k_T$. Together with the fixed role composition, this gives agents of the same role identical incidence-slot counts. It does not imply identical neighborhoods, independent neighbor states, or statistical homogeneity. The additional mean-field assumptions required for closure are stated in Section~III-A. The common-hyperdegree case $k_I=k_T=k$ is included as a special case.
+}
+
+Uniform edge size and regular vertex incidence are distinct properties. If every investor has hyperdegree $k_I$ and every trustee has hyperdegree $k_T$, double counting the role-specific incidences yields
+\begin{equation}
+N_I k_I=L g_I,\qquad N_T k_T=L g_T.
+\label{eq:role_incidence_balance}
+\end{equation}
+Equation~\eqref{eq:role_incidence_balance} is a necessary feasibility constraint for a role-regular construction, rather than a payoff assumption. In the common-hyperdegree special case $k_I=k_T=k$, the corresponding incidence constraints reduce to $Nk=Lg$ and additionally require
+\begin{equation}
+\frac{N_I}{N_T}=\frac{g_I}{g_T},
+\qquad\text{or equivalently}\qquad
+\rho_I=\frac{g_I}{g}.
+\label{eq:common_degree_compatibility}
+\end{equation}
+{\color{RevisionOrange}
+A common hyperdegree therefore cannot be imposed independently of the global and within-edge role ratios. We consider only realizable incidence matrices that satisfy~\eqref{eq:uniform_role_composition} and~\eqref{eq:role_incidence_balance}, and whose columns represent distinct hyperedges. The counting identities alone are not asserted to be sufficient for every proposed parameter tuple; construction and verification of the chosen hypergraph are prerequisites for simulation. The fixed role composition distinguishes this setting from a $g$-uniform hypergraph that constrains only edge size~\cite{shi2024hypergraph}.
+}
+
+For a joint action profile at time $t$, the strategy counts in hyperedge $e_{\ell}$ are
+\begin{align}
+c_{\mathrm{in}}^{(\ell)}(t)
+&=\sum_{i\in\mathcal{V}_{I}}b_{i\ell}
+\mathbb{I}\{a_i(t)=\mathtt{in}\},
+\label{eq:edge_invest_count}\\
+c_{\mathrm{tr}}^{(\ell)}(t)
+&=\sum_{i\in\mathcal{V}_{T}}b_{i\ell}
+\mathbb{I}\{a_i(t)=\mathtt{tr}\},
+\label{eq:edge_trustworthy_count}
+\end{align}
+where $\mathbb{I}\{\cdot\}$ is the indicator function. These counts satisfy $0\leq c_{\mathrm{in}}^{(\ell)}\leq g_I$ and $0\leq c_{\mathrm{tr}}^{(\ell)}\leq g_T$ and uniquely determine the one-game payoffs in~\eqref{eq:invest_payoff}--\eqref{eq:untrustworthy_payoff}, as summarized in Fig.~\ref{fig:role_aware_hypergraph}(b). Thus, topology determines which agents contribute to each local configuration, whereas the payoff map depends only on the role-conditioned strategy counts within that hyperedge. The aggregation of an agent's payoffs over its incident hyperedges is specified together with the role-dependent learning rule in Section~II-C.
+
+\subsection{Role-Dependent Q-Learning and Boltzmann Exploration}
+\label{subsec:role_dependent_qlearning}
+
+{\color{RevisionOrange}
+We model adaptation by stateless Q-learning with Boltzmann exploration, following the distribution-based formulations in~\cite{hu2019meanfield,chu2022regular,shi2024hypergraph,liu2025graphs}. Each round is treated as a terminal stage game: a trustee commits to $\mathtt{tr}$ or $\mathtt{un}$ without observing that round's realized investment count. The investment--return interpretation specifies the payoff, not an observed Markov state. Thus, each agent learns two unconditional action values; a trustee policy conditioned on $c_{\mathrm{in}}$ would define a different learning model.
+}
+
+Each investor $i\in\mathcal{V}_I$ and each trustee $i\in\mathcal{V}_T$ maintain, respectively,
+\begin{equation*}
+\begin{aligned}
+\mathbf{Q}_{i,I}(t)=
+\begin{bmatrix}
+Q_{i,I}(\mathtt{in},t)\\
+Q_{i,I}(\mathtt{no},t)
+\end{bmatrix},
+\qquad
+\mathbf{Q}_{i,T}(t)=
+\begin{bmatrix}
+Q_{i,T}(\mathtt{tr},t)\\
+Q_{i,T}(\mathtt{un},t)
+\end{bmatrix}.
+\end{aligned}
+\end{equation*}
+For a general role $R\in\{I,T\}$ and action $a\in\mathcal{A}_R$, the scalar $Q_{i,R}(a,t)$ estimates the immediate reward obtained when agent $i$ uses action $a$ under its evolving multi-agent environment. The role index $R$ is retained because the action spaces, payoff maps, and learning parameters differ between investors and trustees.
+
+{\color{RevisionGreen}
+Actions are sampled independently across distinct agents conditional on all Q-values before the round. All rewards are computed from this single joint action profile, and all agents then update synchronously. Reusing one action across an agent's incident hyperedges does not imply independent draws for its repeated incidence slots.
+}
+
+At each round, agent $i$ draws a single action $a_i(t)\in\mathcal{A}_{R_i}$ and applies it in every incident hyperedge. The local strategy counts are then evaluated by~\eqref{eq:edge_invest_count} and~\eqref{eq:edge_trustworthy_count}. The payoff in each incident game is subsequently calculated from~\eqref{eq:invest_payoff}--\eqref{eq:untrustworthy_payoff}. To prevent agents with larger hyperdegree from receiving rewards on a different numerical scale, the immediate reward is the average payoff over the $d_i$ hyperedges incident to agent $i$:
+\begin{equation}
+u_i(t)=\frac{1}{d_i}\sum_{\ell=1}^{L}b_{i\ell}
+\pi_{a_i(t)}
+\left(c_{\mathrm{in}}^{(\ell)}(t),
+c_{\mathrm{tr}}^{(\ell)}(t)\right),
+\qquad d_i\geq 1.
+\label{eq:hyperedge_average_reward}
+\end{equation}
+Here, $\pi_{\mathtt{in}}$ depends on both arguments, $\pi_{\mathtt{no}}=0$, and the second argument is immaterial for $\pi_{\mathtt{tr}}$ and $\pi_{\mathtt{un}}$, as specified in~\eqref{eq:invest_payoff}--\eqref{eq:untrustworthy_payoff}. For a role-regular hypergraph, $d_i=k_I$ for investors and $d_i=k_T$ for trustees; under the compatible common-degree special case in~\eqref{eq:common_degree_compatibility}, $d_i=k$ for every agent. The averaging in~\eqref{eq:hyperedge_average_reward} isolates the effect of topology on the composition of experienced interactions rather than allowing hyperdegree to rescale the learning target mechanically.
+
+Following the terminology of multi-agent Q-learning, the strategy of agent $i$ at time $t$ is represented by the role-dependent mixed-strategy vector $\mathbf{x}_{i,R}(t)=\big[x_{i,R}(a,t)\big]_{a\in\mathcal{A}_R}$, with $\sum_{a\in\mathcal{A}_R}x_{i,R}(a,t)=1$.
+Agent $i$ selects action $a$ according to the Boltzmann rule
+\begin{equation}
+x_{i,R}(a,t)=
+\frac{\exp\!\left[\tau_R Q_{i,R}(a,t)\right]}
+{\displaystyle\sum_{a'\in\mathcal{A}_R}
+\exp\!\left[\tau_R Q_{i,R}(a',t)\right]},
+\label{eq:role_boltzmann_policy}
+\end{equation}
+where $\tau_R\geq 0$ is the role-specific inverse temperature. Thus, $\tau_R=0$ gives the uniform policy, increasing $\tau_R$ reduces exploration, and $\tau_R\rightarrow\infty$ approaches greedy selection, with ties split uniformly. Calling $\tau_R$ an inverse temperature is consistent with its position as the multiplier of the Q-value in~\eqref{eq:role_boltzmann_policy}; this avoids the opposite convention in which temperature appears in the denominator.
+
+For either binary action set, let $a_R^{+}$ denote the focal action and $a_R^{-}$ its alternative, and define $\Delta Q_{i,R}(t)=Q_{i,R}(a_R^{+},t)-Q_{i,R}(a_R^{-},t)$.
+Dividing both the numerator and denominator of~\eqref{eq:role_boltzmann_policy} for $a_R^{+}$ by $\exp[\tau_RQ_{i,R}(a_R^{+},t)]$ gives the unified logistic form
+\begin{equation*}
+\begin{aligned}
+x_{i,R}(a_R^{+},t)
+&=\frac{1}{1+\exp[-\tau_R\Delta Q_{i,R}(t)]},\\
+x_{i,R}(a_R^{-},t)&=1-x_{i,R}(a_R^{+},t).
+\end{aligned}
+\end{equation*}
+For investors, $(a_I^{+},a_I^{-})=(\mathtt{in},\mathtt{no})$; for trustees, $(a_T^{+},a_T^{-})=(\mathtt{tr},\mathtt{un})$. This logistic form retains the behavioral asymmetry through the role-specific inverse temperatures $(\tau_I,\tau_T)$.
+
+After receiving $u_i(t)$, agent $i$ updates only the Q-value of the selected action according to
+\begin{equation}
+\begin{aligned}
+Q_{i,R_i}(a_i(t),t+1)
+&\leftarrow Q_{i,R_i}(a_i(t),t)\\
+&\quad+\eta_{R_i}\big[u_i(t)-Q_{i,R_i}(a_i(t),t)\big],
+\end{aligned}
+\label{eq:selected_q_update}
+\end{equation}
+{\color{RevisionOrange}
+Here $0<\eta_R\leq1$ is the role-specific learning rate, and unselected Q-values remain unchanged. We estimate immediate stage rewards, with no discounted continuation term $\gamma\max_{a'}Q(s',a')$. This terminal-stage objective is a modeling choice; statelessness alone does not require a zero continuation value in every repeated-game learning formulation.
+}
+
+These microscopic learning rules define the agent-based dynamics. Section III derives their population-level counterpart by averaging over role-dependent local configurations and tracking the resulting transport of Q-value distributions.
+
+\section{Q-Learning Dynamics on Role-Aware Hypergraphs}
+\subsection{Role-Dependent Local Configurations}
+\label{subsec:role_dependent_q_dynamics}
+
+{\color{RevisionOrange}
+Following the configuration-based arguments of Chu \emph{et al.}~\cite{chu2022regular}, Shi \emph{et al.}~\cite{shi2024hypergraph}, and Liu \emph{et al.}~\cite{liu2025graphs}, we specify local configurations, evaluate their rewards, and average them to obtain a Q-value drift. The present model distinguishes the focal role and retains counts for each incident hyperedge. In general, nonlinear investment aggregation and the joint dependence of investor payoffs on both role counts prevent reconstruction of realized rewards from totals pooled across hyperedges.
+}
+
+Consider a focal agent $i$ of role $R\in\{I,T\}$ in a role-regular hypergraph, so that $d_i=k_R$. Use $s\in\{1,\ldots,k_R\}$ as a local index for its incident hyperedges. After excluding the focal agent, each incident hyperedge contains $m_{I|R}=g_I-\mathbb{I}\{R=I\}$ investor slots and $m_{T|R}=g_T-\mathbb{I}\{R=T\}$ trustee slots. Let $z_{I,s}$ be the number of other investors choosing action $\mathtt{in}$ and $z_{T,s}$ the number of other trustees choosing action $\mathtt{tr}$ in incident hyperedge $s$. The complete local configuration of the focal agent and its configuration space are
+\begin{align}
+\boldsymbol{\omega}_R=
+\big((z_{I,1},z_{T,1}),\ldots,(z_{I,k_R},z_{T,k_R})\big)
+&\in\Omega_R,
+\label{eq:role_local_configuration}
+\\
+\Omega_R=
+\prod_{s=1}^{k_R}
+\big(\{0,\ldots,m_{I|R}\}\times
+\{0,\ldots,m_{T|R}\}\big),
+\label{eq:role_configuration_space}
+\end{align}
+{\color{RevisionOrange}
+The vector $\boldsymbol\omega_R$ records the two role-specific action counts in each incident hyperedge, and $\Omega_R$ is their Cartesian-product ambient space. A focal investor has $k_I(g_I-1)$ investor slots and $k_Ig_T$ trustee slots; a focal trustee has $k_Tg_I$ investor slots and $k_T(g_T-1)$ trustee slots. These are incidence counts, not counts of distinct neighbors or global population sizes. If a neighbor occurs in several hyperedges, its action is identical in all those slots. Accordingly, on a fixed overlapping hypergraph the realizable configurations may occupy only a subset of $\Omega_R$.
+}
+
+For a candidate focal action $a\in\mathcal A_R$, the full strategy counts in incident hyperedge $s$ are $z_{I,s}+\mathbb{I}\{R=I,\ a=\mathtt{in}\}$ and $z_{T,s}+\mathbb{I}\{R=T,\ a=\mathtt{tr}\}$. Substituting these counts into the payoff map {\color{RevisionOrange}$\pi_a$} and averaging over the $k_R$ incident games gives
+\begin{equation}
+\begin{aligned}
+r_R(a\mid\boldsymbol{\omega}_R)
+&=\frac{1}{k_R}\sum_{s=1}^{k_R}
+\pi_a\!\left(
+z_{I,s}+\mathbb{I}\{R=I,\ a=\mathtt{in}\},\right.\\[-2pt]
+&\hspace{8em}\left.
+z_{T,s}+\mathbb{I}\{R=T,\ a=\mathtt{tr}\}
+\right).
+\end{aligned}
+\label{eq:role_configuration_reward}
+\end{equation}
+
+{\color{RevisionOrange}
+We close the configuration law by two assumptions: each role-$S$ neighbor slot has the same action probability $\bar x_S(t)$, independent of the focal Q-vector, and all incidence slots are treated as independent. This combines a homogeneous-neighbor approximation with an independent-slot approximation, paralleling the mean-policy substitution in~\cite{liu2025graphs}, Supplementary Appendix~B. Under this closure we define
+}
+{\color{RevisionOrange}
+\begin{align}
+f_R(\boldsymbol{\omega}_R,t)
+&=\prod_{s=1}^{k_R}\Big[
+\binom{m_{I|R}}{z_{I,s}}
+\bar{x}_I(t)^{z_{I,s}}
+[1-\bar{x}_I(t)]^{m_{I|R}-z_{I,s}}
+\nonumber\\[-2pt]
+&\quad\times
+\binom{m_{T|R}}{z_{T,s}}
+\bar{x}_T(t)^{z_{T,s}}
+[1-\bar{x}_T(t)]^{m_{T|R}-z_{T,s}}\Big].
+\label{eq:role_configuration_probability}
+\end{align}
+}
+Because each factor is a normalized binomial mass function, $\sum_{\boldsymbol{\omega}_R\in\Omega_R}f_R(\boldsymbol{\omega}_R,t)=1$.
+Here the role-specific population mean policies are
+\begin{align}
+\bar{x}_I(t)&=\frac{1}{N_I}\sum_{j\in\mathcal{V}_I}x_{j,I}(\mathtt{in},t),
+\label{eq:mean_invest_policy}\\
+\bar{x}_T(t)&=\frac{1}{N_T}\sum_{j\in\mathcal{V}_T}x_{j,T}(\mathtt{tr},t).
+\label{eq:mean_trust_policy}
+\end{align}
+{\color{RevisionOrange}
+The quantities in~\eqref{eq:mean_invest_policy} and~\eqref{eq:mean_trust_policy} are averages of action probabilities, not realized action fractions. Role regularity makes uniform incidence-slot and uniform vertex sampling within each role have the same marginal weights, but does not make every focal neighborhood representative of that role. Equation~\eqref{eq:role_configuration_probability} is exact for the stipulated independent, identically parameterized slots. For a fixed hypergraph it is generally approximate: distinct neighbors can have different policies, shared neighbors induce repeated-slot dependence, and local policies can correlate with the focal Q-vector. A larger population alone does not eliminate these effects. At probability endpoints, binomial masses use the convention $0^0=1$.
+}
+
+For investors and trustees, respectively,~\eqref{eq:role_configuration_reward} becomes
+\begin{align}
+r_I(\mathtt{in}\mid\boldsymbol{\omega}_I)
+&=\frac{1}{k_I}\sum_{s=1}^{k_I}
+\pi_{\mathtt{in}}(z_{I,s}+1,z_{T,s}),
+\label{eq:investor_configuration_reward_in}\\
+r_I(\mathtt{no}\mid\boldsymbol{\omega}_I)&=0,
+\label{eq:investor_configuration_reward_no}\\
+r_T(\mathtt{tr}\mid\boldsymbol{\omega}_T)
+&=\frac{1}{k_T}\sum_{s=1}^{k_T}
+\pi_{\mathtt{tr}}(z_{I,s}),
+\label{eq:trustee_configuration_reward_tr}\\
+r_T(\mathtt{un}\mid\boldsymbol{\omega}_T)
+&=\frac{1}{k_T}\sum_{s=1}^{k_T}
+\pi_{\mathtt{un}}(z_{I,s}).
+\label{eq:trustee_configuration_reward_un}
+\end{align}
+Equations~\eqref{eq:investor_configuration_reward_in}--\eqref{eq:trustee_configuration_reward_un} expose the agents' payoff asymmetry: the investor reward depends on both role populations through $(z_{I,s},z_{T,s})$, while the trustee reward depends on the investor-side configuration only.
+
+{\color{RevisionOrange}
+\textit{Lemma 1 (expected reward under the role-conditioned closure):} Under the configuration law~\eqref{eq:role_configuration_probability}, the expected reward for role $R$ and candidate action $a\in\mathcal A_R$ is
+}
+\begin{equation}
+\mu_R^{a}(t)=
+\sum_{\boldsymbol{\omega}_R\in\Omega_R}
+f_R(\boldsymbol{\omega}_R,t)
+r_R(a\mid\boldsymbol{\omega}_R).
+\label{eq:role_expected_reward}
+\end{equation}
+{\color{RevisionOrange}
+\textit{Proof:} The product of normalized binomial masses defines a probability measure on $\Omega_R$. Taking the expectation of the configuration reward~\eqref{eq:role_configuration_reward} with respect to that measure gives~\eqref{eq:role_expected_reward}. The identity is exact within the closure and does not assert that this measure equals the joint configuration law of a fixed hypergraph.
+}
+
+{\color{RevisionGreen}
+The mean rewards can be reduced to single-hyperedge expectations. Let $Z\sim\operatorname{Bin}(g_I-1,\bar x_I)$ and $Y\sim\operatorname{Bin}(g_I,\bar x_I)$, with time arguments suppressed. Independence of the two role counts within an edge gives
+\begin{equation*}
+\begin{aligned}
+\mu_I^{\mathtt{in}}
+ &=r\bar x_T\,\mathbb E\!\left[\frac{F_w(Z+1)}{Z+1}\right]-(1-\bar x_T),\\
+\mu_I^{\mathtt{no}}&=0,\\
+\mu_T^{\mathtt{tr}}&=\frac{r}{g_T}\mathbb E[F_w(Y)],\\
+\mu_T^{\mathtt{un}}&=\frac{1}{g_T}\mathbb E[F_w(Y)].
+\end{aligned}
+\end{equation*}
+Indeed, linearity of expectation and identical edge marginals imply $k_R^{-1}\sum_{s=1}^{k_R}\mathbb E[\pi_a]=\mathbb E[\pi_a]$. Thus, at fixed $(g_I,g_T)$ the averaged reward has no explicit hyperdegree dependence in this closure. This does not establish hyperdegree independence of the stochastic learning process: reward fluctuations and neighborhood correlations have been discarded. The nonlinear expectations remain finite binomial sums and must not be replaced by payoffs evaluated at mean counts.
+}
+
+{\color{RevisionOrange}
+The microscopic conditional expectation must be distinguished from its mean-field replacement. Let $\mathcal F_t$ contain the fixed hypergraph and the full history before round-$t$ action selection. Write $P_i(\boldsymbol\omega_R\mid\mathcal F_t)$ for the actual distribution of the focal agent's neighbor configuration, assigning zero probability to infeasible configurations, and define
+\begin{equation*}
+\widetilde\mu_i^a(t)=\sum_{\boldsymbol\omega_R\in\Omega_R}
+P_i(\boldsymbol\omega_R\mid\mathcal F_t)
+r_R(a\mid\boldsymbol\omega_R).
+\end{equation*}
+Conditional independence of distinct agents' action draws makes this the expected reward given that agent $i$ selects $a$. The selected-action update therefore gives
+\begin{equation*}
+\begin{aligned}
+&\mathbb E[Q_{i,R}(a,t+1)-Q_{i,R}(a,t)\\
+&\qquad\mid a_i(t)=a,\mathcal F_t]
+=\eta_R[\widetilde\mu_i^a(t)-Q_{i,R}(a,t)].
+\end{aligned}
+\end{equation*}
+If $a$ is not selected, its increment is zero. Averaging over this selection event yields the exact identity
+\begin{align}
+&\mathbb E[Q_{i,R}(a,t+1)-Q_{i,R}(a,t)\mid\mathcal F_t]
+\nonumber\\
+&\quad=\eta_Rx_{i,R}(a,t)
+[\widetilde\mu_i^a(t)-Q_{i,R}(a,t)].
+\label{eq:expected_q_increment}
+\end{align}
+The approximation $P_i\approx f_R$ then replaces $\widetilde\mu_i^a$ by $\mu_R^a$; this is an additional closure, not a consequence of the law of total expectation. Let $x_R(a\mid\mathbf Q_R)$ denote~\eqref{eq:role_boltzmann_policy} evaluated at a generic role-$R$ Q-vector. On a continuous time coordinate measured in rounds, the resulting mean-field drift is
+\begin{equation}
+v_R^a(\mathbf Q_R,t)
+=\eta_Rx_R(a\mid\mathbf Q_R)
+[\mu_R^a(t)-Q_R(a)].
+\label{eq:role_q_change_rate}
+\end{equation}
+}
+
+{\color{RevisionOrange}
+The action probability appears once because only the selected coordinate is updated, as in the expected-increment calculation of Liu \emph{et al.}~\cite{liu2025graphs}, Lemma~3 and Supplementary Appendix~C. Here $\mu_I^{\mathtt{in}}$ depends on both role means, whereas $\mu_T^{\mathtt{tr}}$ and $\mu_T^{\mathtt{un}}$ depend directly only on $\bar x_I$. Section~III-B describes the distributions transported by these role-dependent drift fields.
+}
+
+\subsection{Coupled Evolution of Q-Value Distributions}
+\label{subsec:coupled_q_distributions}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{fig_coupled_qvalue_transport.pdf}
+\caption{Coupled transport of the role-dependent Q-value distributions. (a) The investor density $p_I$ occupies the two-dimensional space with action coordinates $Q_I(\mathtt{in})$ and $Q_I(\mathtt{no})$. The dashed infinitesimal region $\mathcal B_I$ gains or loses probability mass through the signed fluxes $J_I^{\mathtt{in}}$ and $J_I^{\mathtt{no}}$ on opposite faces. (b) The trustee density $p_T$ evolves analogously in the distinct coordinates $Q_T(\mathtt{tr})$ and $Q_T(\mathtt{un})$. (c) The two densities and their role-specific Boltzmann maps determine $(\bar x_I,\bar x_T)$, which parameterize the local-configuration probabilities $f_R$ and hence the expected rewards $\mu_R^a$. The conditional velocity $g_R^a$ contains no action probability; action averaging gives $v_R^a=x_Rg_R^a$, and the probability flux is $J_R^a=p_Rv_R^a$. The continuity equations feed the transported densities back into the same closure. Blue and orange distinguish the role-specific action sets, payoff maps, and learning parameters $(\eta_R,\tau_R)$ of investors and trustees; purple links denote cross-role coupling. Density contours are schematic and do not represent simulation data.}
+\label{fig:coupled_qvalue_transport}
+\end{figure*}
+
+{\color{RevisionGreen}
+We describe the mean-field surrogate, not an exact reduction of the finite hypergraph process. Within each role, a common drift is obtained by the closure in Section~III-A. Assume initially that the role distributions have densities and that $\tau_R$ is finite; distributions with atoms can instead be interpreted as probability measures in the weak formulation below.
+}
+
+We now lift the individual dynamics to the population level by treating agents of each role as probability mass transported in a role-specific Q-value space. An investor occupies $\mathbf Q_I=[Q_I(\mathtt{in}),Q_I(\mathtt{no})]^{\mathsf T}\in\mathcal Q_I\simeq\mathbb R^2$, whereas a trustee occupies $\mathbf Q_T=[Q_T(\mathtt{tr}),Q_T(\mathtt{un})]^{\mathsf T}\in\mathcal Q_T\simeq\mathbb R^2$. Let $p_I(\mathbf Q_I,t)$ and $p_T(\mathbf Q_T,t)$ denote their respective Q-value probability densities. They are nonnegative and are normalized separately,
+\begin{equation}
+\int_{\mathcal Q_I}p_I(\mathbf Q_I,t)\,d\mathbf Q_I=1,
+\label{eq:investor_density_normalization}
+\end{equation}
+\begin{equation}
+\int_{\mathcal Q_T}p_T(\mathbf Q_T,t)\,d\mathbf Q_T=1,
+\label{eq:trustee_density_normalization}
+\end{equation}
+{\color{RevisionOrange}
+Here $d\mathbf Q_R=\prod_{a\in\mathcal A_R}dQ_R(a)$. For a finite population the empirical measure is $\nu_R^N(t)=N_R^{-1}\sum_{i\in\mathcal V_R}\delta_{\mathbf Q_{i,R}(t)}$, where $\delta$ is the Dirac measure. Integrating the policy against $\nu_R^N$ gives the empirical mean exactly. Replacing that empirical measure by the modeled role distribution gives the density closure
+}
+\begin{equation}
+\bar x_I(t)=\int_{\mathcal Q_I}
+x_I(\mathtt{in}\mid\mathbf Q_I)
+p_I(\mathbf Q_I,t)\,d\mathbf Q_I,
+\label{eq:investor_density_policy}
+\end{equation}
+\begin{equation}
+\bar x_T(t)=\int_{\mathcal Q_T}
+x_T(\mathtt{tr}\mid\mathbf Q_T)
+p_T(\mathbf Q_T,t)\,d\mathbf Q_T.
+\label{eq:trustee_density_policy}
+\end{equation}
+Here $x_R(a\mid\mathbf Q_R)$ is the Boltzmann probability in~\eqref{eq:role_boltzmann_policy}, evaluated at the Q-value point $\mathbf Q_R$. Equations~\eqref{eq:investor_density_policy} and~\eqref{eq:trustee_density_policy} convert the two density fields into the role-average actions that parameterize the local-configuration probability~\eqref{eq:role_configuration_probability}.
+
+{\color{RevisionGreen}
+The continuous-time approximation uses a common small-step scaling. Write $\eta_R=\varepsilon\alpha_R$, where $\alpha_I,\alpha_T>0$ are fixed, and use the slow time $\vartheta=\varepsilon n$ for discrete round $n$. For fixed game parameters and bounded initial Q-values, rewards and Q-values stay bounded because a selected update is a convex combination of the old value and a bounded reward. For any twice continuously differentiable test function $\varphi$ with compact support, a one-step Taylor expansion under the closure gives
+\begin{equation*}
+\begin{aligned}
+\frac{\mathbb E[\Delta\varphi\mid\mathbf Q_R]}{\varepsilon}
+&=\sum_{a\in\mathcal A_R}\partial_{Q_R(a)}\varphi\,
+\alpha_R x_R(a\mid\mathbf Q_R)\\
+&\qquad\times[\mu_R^a-Q_R(a)]+O(\varepsilon).
+\end{aligned}
+\end{equation*}
+The second-order contribution vanishes formally as $\varepsilon\to0$ at fixed $(\alpha_I,\alpha_T)$. Returning to round time $t=\vartheta/\varepsilon$ recovers the drift~\eqref{eq:role_q_change_rate}. Thus a round is not made infinitesimal while holding a nonzero learning rate fixed. This generator argument, following the test-function route in~\cite{liu2025graphs}, Theorem~1, justifies a leading-order transport approximation within the stated closure, not convergence of an arbitrary fixed-graph system.
+}
+
+{\color{RevisionOrange}
+In round-time units, define the conditional expected increment, given selection of action $a$, by
+}
+\begin{equation}
+g_R^a(\mathbf Q_R,t)
+=\eta_R\big[\mu_R^a(t)-Q_R(a)\big],
+\qquad a\in\mathcal A_R.
+\label{eq:conditional_q_velocity}
+\end{equation}
+This conditional velocity contains no action-selection probability. Averaging over the selection event gives the unconditional expected drift $v_R^a=x_R(a\mid\mathbf Q_R)g_R^a$, which is exactly~\eqref{eq:role_q_change_rate}. The signed probability flux along the coordinate associated with action $a$ is then
+\begin{equation}
+\begin{aligned}
+J_R^a(\mathbf Q_R,t)
+&=p_R(\mathbf Q_R,t)v_R^a(\mathbf Q_R,t)\\
+&=p_R(\mathbf Q_R,t)x_R(a\mid\mathbf Q_R)
+g_R^a(\mathbf Q_R,t).
+\end{aligned}
+\label{eq:role_probability_flux}
+\end{equation}
+{\color{RevisionOrange}
+The Boltzmann probability therefore enters the flux exactly once. Multiplying by it again would double-count action selection.
+}
+
+{\color{RevisionGreen}
+Averaging the first-order generator over the role distribution yields its weak evolution law,
+\begin{equation*}
+\frac{d}{dt}\int\varphi p_R\,d\mathbf Q_R
+=\sum_{a\in\mathcal A_R}\int
+\partial_{Q_R(a)}\varphi\,v_R^a p_R\,d\mathbf Q_R.
+\end{equation*}
+Integration by parts gives $\partial_t p_R=-\sum_a\partial_{Q_R(a)}(p_Rv_R^a)$ in the distributional sense. The derivative acts on the full flux, including the Q-dependent drift. This weak form also applies to atomic initial measures; it does not require a smooth density to emerge from identical initial Q-values.
+}
+
+Figure~\ref{fig:coupled_qvalue_transport}(a) and (b) illustrates the mass balance underlying the distribution equations. For a role $R$, consider an infinitesimal rectangle $\mathcal B_R=\prod_{a\in\mathcal A_R}[q_R(a),q_R(a)+dq_R(a)]$ with area $dV_R=\prod_{a\in\mathcal A_R}dq_R(a)$. Conservation of role-$R$ probability mass gives
+\begin{equation}
+\frac{d}{dt}\int_{\mathcal B_R}p_R(\mathbf Q_R,t)\,d\mathbf Q_R
+=-\int_{\partial\mathcal B_R}\mathbf J_R(\mathbf Q_R,t)
+\mathbin{\cdot}\mathbf n_R\,dS,
+\label{eq:control_volume_conservation}
+\end{equation}
+where $\mathbf J_R=[J_R^a]_{a\in\mathcal A_R}$ and $\mathbf n_R$ is the outward unit normal. Let $\mathbf e_a$ denote the unit vector along coordinate $Q_R(a)$ and let $dS_R^a=dV_R/dq_R(a)$ be the length of either face normal to that coordinate. The difference between the outgoing flux at the upper face and the incoming flux at the lower face yields
+\begin{align}
+\frac{\partial p_R(\mathbf q_R,t)}{\partial t}dV_R
+&=-\sum_{a\in\mathcal A_R}
+\big[J_R^a(\mathbf q_R+dq_R(a)\mathbf e_a,t)
+\nonumber\\[-2pt]
+&\hspace{6em}{}-J_R^a(\mathbf q_R,t)\big]dS_R^a
++o(dV_R).
+\label{eq:control_volume_face_balance}
+\end{align}
+Dividing~\eqref{eq:control_volume_face_balance} by $dV_R$, using $dS_R^a/dV_R=1/dq_R(a)$, and taking $dq_R(a)\rightarrow0$ gives one continuity equation for each role:
+\begin{align}
+\frac{\partial p_I}{\partial t}
+&=-\frac{\partial J_I^{\mathtt{in}}}{\partial Q_I(\mathtt{in})}
+-\frac{\partial J_I^{\mathtt{no}}}{\partial Q_I(\mathtt{no})},
+\label{eq:investor_continuity}
+\end{align}
+\begin{align}
+\frac{\partial p_T}{\partial t}
+&=-\frac{\partial J_T^{\mathtt{tr}}}{\partial Q_T(\mathtt{tr})}
+-\frac{\partial J_T^{\mathtt{un}}}{\partial Q_T(\mathtt{un})}.
+\label{eq:trustee_continuity}
+\end{align}
+{\color{RevisionOrange}
+The arguments $(\mathbf Q_R,t)$ are suppressed in~\eqref{eq:investor_continuity} and~\eqref{eq:trustee_continuity}. For smooth densities and fluxes, the control-volume derivation is the classical counterpart of the weak formulation. Each role's mass is conserved when the boundary integral of the normal flux vanishes, for example with sufficiently decaying flux on $\mathbb R^2$. On a bounded numerical domain, a zero-flux boundary must be compatible with the drift and the initial support; arbitrary truncation of a transporting density need not preserve the intended dynamics.
+}
+
+Equations~\eqref{eq:investor_continuity} and~\eqref{eq:trustee_continuity} are coupled, rather than two independent transport equations. At time $t$, $p_I$ and $p_T$ determine $(\bar x_I,\bar x_T)$ through~\eqref{eq:investor_density_policy} and~\eqref{eq:trustee_density_policy}; these averages determine $f_R$ in~\eqref{eq:role_configuration_probability}, whose configuration average produces $\mu_R^a$ through~\eqref{eq:role_expected_reward}; finally, $\mu_R^a$ determines $g_R^a$, $v_R^a$, and $J_R^a$ through~\eqref{eq:conditional_q_velocity},~\eqref{eq:role_q_change_rate}, and~\eqref{eq:role_probability_flux}. The coupling is asymmetric: $p_I$ changes $\bar x_I$ and therefore the expected rewards of both roles, whereas $p_T$ changes $\bar x_T$ and thereby the investor reward. Although $f_T$ contains a trustee-slot factor, summing that normalized factor removes $\bar x_T$ from $\mu_T^a$ because the trustee payoff in~\eqref{eq:trustee_configuration_reward_tr} and~\eqref{eq:trustee_configuration_reward_un} is independent of $z_{T,s}$.
+
+{\color{RevisionOrange}
+Equations~\eqref{eq:investor_continuity} and~\eqref{eq:trustee_continuity} are first-order continuity equations for the deterministic mean-field surrogate. They omit the finite-step randomness of action selection and rewards; increasing population size alone does not remove that randomness for an individual agent. A finite-step fluctuation model would require second conditional moments of the actual Q-increment and a specified time scaling, rather than the square of its mean drift. Role regularity supplies common incidence counts, while the homogeneous-neighbor closure supplies a common drift within each role. Hyperdegree-heterogeneous or correlation-resolving descriptions are outside the present scope.
+}
+
+{\color{RevisionOrange}
+The model combines the asymmetric trust-game payoffs of Lim and Masuda~\cite{lim2024trust} with the Q-distribution framework of Hu \emph{et al.}~\cite{hu2019meanfield}, the regular-graph configuration approach of Chu \emph{et al.}~\cite{chu2022regular}, the hypergraph setting of Shi \emph{et al.}~\cite{shi2024hypergraph}, and the explicit expected-increment and weak-form arguments of Liu \emph{et al.}~\cite{liu2025graphs}. Its focus is the coupling of two role-specific distributions on the restricted hypergraphs defined in Section~II-B. Given initial role distributions, the configuration law, expected rewards, policy integrals, and fluxes close the two transport equations. Their quantitative accuracy for the discrete fixed-hypergraph process remains to be tested; no numerical validation is claimed here.
+}
+
+
+% An example of a floating figure using the graphicx package.
+% Note that \label must occur AFTER (or within) \caption.
+% For figures, \caption should occur after the \includegraphics.
+% Note that IEEEtran v1.7 and later has special internal code that
+% is designed to preserve the operation of \label within \caption
+% even when the captionsoff option is in effect. However, because
+% of issues like this, it may be the safest practice to put all your
+% \label just after \caption rather than within \caption{}.
+%
+% Reminder: the "draftcls" or "draftclsnofoot", not "draft", class
+% option should be used if it is desired that the figures are to be
+% displayed while in draft mode.
+%
+%\begin{figure}[!t]
+%\centering
+%\includegraphics[width=2.5in]{myfigure}
+% where an .eps filename suffix will be assumed under latex, 
+% and a .pdf suffix will be assumed for pdflatex; or what has been declared
+% via \DeclareGraphicsExtensions.
+%\caption{Simulation results for the network.}
+%\label{fig_sim}
+%\end{figure}
+
+% Note that the IEEE typically puts floats only at the top, even when this
+% results in a large percentage of a column being occupied by floats.
+
+
+% An example of a double column floating figure using two subfigures.
+% (The subfig.sty package must be loaded for this to work.)
+% The subfigure \label commands are set within each subfloat command,
+% and the \label for the overall figure must come after \caption.
+% \hfil is used as a separator to get equal spacing.
+% Watch out that the combined width of all the subfigures on a 
+% line do not exceed the text width or a line break will occur.
+%
+%\begin{figure*}[!t]
+%\centering
+%\subfloat[Case I]{\includegraphics[width=2.5in]{box}%
+%\label{fig_first_case}}
+%\hfil
+%\subfloat[Case II]{\includegraphics[width=2.5in]{box}%
+%\label{fig_second_case}}
+%\caption{Simulation results for the network.}
+%\label{fig_sim}
+%\end{figure*}
+%
+% Note that often IEEE papers with subfigures do not employ subfigure
+% captions (using the optional argument to \subfloat[]), but instead will
+% reference/describe all of them (a), (b), etc., within the main caption.
+% Be aware that for subfig.sty to generate the (a), (b), etc., subfigure
+% labels, the optional argument to \subfloat must be present. If a
+% subcaption is not desired, just leave its contents blank,
+% e.g., \subfloat[].
+
+
+% An example of a floating table. Note that, for IEEE style tables, the
+% \caption command should come BEFORE the table and, given that table
+% captions serve much like titles, are usually capitalized except for words
+% such as a, an, and, as, at, but, by, for, in, nor, of, on, or, the, to
+% and up, which are usually not capitalized unless they are the first or
+% last word of the caption. Table text will default to \footnotesize as
+% the IEEE normally uses this smaller font for tables.
+% The \label must come after \caption as always.
+%
+%\begin{table}[!t]
+%% increase table row spacing, adjust to taste
+%\renewcommand{\arraystretch}{1.3}
+% if using array.sty, it might be a good idea to tweak the value of
+% \extrarowheight as needed to properly center the text within the cells
+%\caption{An Example of a Table}
+%\label{table_example}
+%\centering
+%% Some packages, such as MDW tools, offer better commands for making tables
+%% than the plain LaTeX2e tabular which is used here.
+%\begin{tabular}{|c||c|}
+%\hline
+%One & Two\\
+%\hline
+%Three & Four\\
+%\hline
+%\end{tabular}
+%\end{table}
+
+
+% Note that the IEEE does not put floats in the very first column
+% - or typically anywhere on the first page for that matter. Also,
+% in-text middle ("here") positioning is typically not used, but it
+% is allowed and encouraged for Computer Society conferences (but
+% not Computer Society journals). Most IEEE journals/conferences use
+% top floats exclusively. 
+% Note that, LaTeX2e, unlike IEEE journals/conferences, places
+% footnotes above bottom floats. This can be corrected via the
+% \fnbelowfloat command of the stfloats package.
+
+
+
+
+\section{Conclusion}
+The conclusion goes here.
+
+
+
+
+
+% if have a single appendix:
+%\appendix[Proof of the Zonklar Equations]
+% or
+%\appendix  % for no appendix heading
+% do not use \section anymore after \appendix, only \section*
+% is possibly needed
+
+% use appendices with more than one appendix
+% then use \section to start each appendix
+% you must declare a \section before using any
+% \subsection or using \label (\appendices by itself
+% starts a section numbered zero.)
+%
+
+
+\appendices
+\section{Proof of the First Zonklar Equation}
+Appendix one text goes here.
+
+% you can choose not to have a title for an appendix
+% if you want by leaving the argument blank
+\section{}
+Appendix two text goes here.
+
+
+% use section* for acknowledgment
+\section*{Acknowledgment}
+
+
+The authors would like to thank...
+
+
+% Can use something like this to put references on a page
+% by themselves when using endfloat and the captionsoff option.
+\ifCLASSOPTIONcaptionsoff
+  \newpage
+\fi
+
+
+
+% trigger a \newpage just before the given reference
+% number - used to balance the columns on the last page
+% adjust value as needed - may need to be readjusted if
+% the document is modified later
+%\IEEEtriggeratref{8}
+% The "triggered" command can be changed if desired:
+%\IEEEtriggercmd{\enlargethispage{-5in}}
+
+% references section
+
+% can use a bibliography generated by BibTeX as a .bbl file
+% BibTeX documentation can be easily obtained at:
+% http://mirror.ctan.org/biblio/bibtex/contrib/doc/
+% The IEEEtran BibTeX style support page is at:
+% http://www.michaelshell.org/tex/ieeetran/bibtex/
+%\bibliographystyle{IEEEtran}
+% argument is your BibTeX string definitions and bibliography database(s)
+%\bibliography{IEEEabrv,../bib/paper}
+%
+% <OR> manually copy in the resultant .bbl file
+% set second argument of \begin to the number of references
+% (used to reserve space for the reference number labels box)
+\begin{thebibliography}{9}
+
+\bibitem{lim2024trust}
+I.~S. Lim and N.~Masuda, ``To trust or not to trust: Evolutionary dynamics
+of an asymmetric $N$-player trust game,'' \emph{IEEE Trans. Evol. Comput.},
+vol.~28, pp.~117--131, 2024, doi: 10.1109/TEVC.2023.3244537.
+
+\bibitem{shi2024hypergraph}
+J.~Shi, C.~Liu, and J.~Liu, ``Hypergraph-based model for modeling
+multi-agent Q-learning dynamics in public goods games,'' \emph{IEEE Trans.
+Netw. Sci. Eng.}, {\color{RevisionOrange}
+vol.~11, no.~6, pp.~6169--6179, Nov./Dec. 2024, doi: 10.1109/TNSE.2024.3473941.
+}
+
+\bibitem{hu2019meanfield}
+S.~Hu, C.-W. Leung, and H.-F. Leung, ``Modelling the dynamics of
+multiagent Q-learning in repeated symmetric games: A mean field theoretic
+approach,'' in \emph{Advances in Neural Information Processing Systems},
+vol.~32, 2019, pp.~12125--12135.
+
+\bibitem{chu2022regular}
+C.~Chu, Y.~Li, J.~Liu, S.~Hu, X.~Li, and Z.~Wang, ``A formal model for
+multiagent Q-learning dynamics on regular graphs,'' in \emph{Proc. 31st Int.
+Joint Conf. Artif. Intell.}, 2022, pp.~194--200,
+doi: 10.24963/ijcai.2022/28.
+
+\bibitem{liu2025graphs}
+{\color{RevisionGreen}
+J.~Liu, G.~Jiang, C.~Chu, Y.~Li, Z.~Wang, and S.~Hu,
+``A formal model for multiagent Q-learning on graphs,''
+\emph{Sci. China Inf. Sci.}, vol.~68, no.~9, Art.~no.~192206, 2025,
+doi: 10.1007/s11432-024-4289-6.}
+
+\bibitem{IEEEhowto:kopka}
+H.~Kopka and P.~W. Daly, \emph{A Guide to \LaTeX}, 3rd~ed.\hskip 1em plus
+  0.5em minus 0.4em\relax Harlow, England: Addison-Wesley, 1999.
+
+\end{thebibliography}
+
+% biography section
+% 
+% If you have an EPS/PDF photo (graphicx package needed) extra braces are
+% needed around the contents of the optional argument to biography to prevent
+% the LaTeX parser from getting confused when it sees the complicated
+% \includegraphics command within an optional argument. (You could create
+% your own custom macro containing the \includegraphics command to make things
+% simpler here.)
+%\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{mshell}}]{Michael Shell}
+% or if you just want to reserve a space for a photo:
+
+\begin{IEEEbiography}{Michael Shell}
+Biography text here.
+\end{IEEEbiography}
+
+% if you will not have a photo at all:
+\begin{IEEEbiographynophoto}{John Doe}
+Biography text here.
+\end{IEEEbiographynophoto}
+
+% insert where needed to balance the two columns on the last page with
+% biographies
+%\newpage
+
+\begin{IEEEbiographynophoto}{Jane Doe}
+Biography text here.
+\end{IEEEbiographynophoto}
+
+% You can push biographies down or up by placing
+% a \vfill before or after them. The appropriate
+% use of \vfill depends on what kind of text is
+% on the last page and whether or not the columns
+% are being equalized.
+
+%\vfill
+
+% Can be used to pull up biographies so that the bottom of the last one
+% is flush with the other column.
+%\enlargethispage{-5in}
+
+
+
+% that's all folks
+\end{document}
