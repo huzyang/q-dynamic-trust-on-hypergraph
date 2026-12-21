@@ -1,0 +1,66 @@
+{
+  "seed": 826734,
+  "m": 11,
+  "k": 5,
+  "reps": 48,
+  "times": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    12,
+    20,
+    30,
+    40
+  ],
+  "eps": [
+    0.002,
+    0.0005
+  ],
+  "alpha": [
+    0.7,
+    1.0
+  ],
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "numpy": "2.3.5",
+  "certificate": {
+    "low_max": [
+      "0.0434549107110720189439718069674067737167009562785230170005840",
+      "0.0434549107110720189439718069674067737167009562785230170005845"
+    ],
+    "high_min": [
+      "0.964887535173737933342622956013161911976916071847664456762435",
+      "0.964887535173737933342622956013161911976916071847664456762445"
+    ],
+    "y_min": [
+      "0.431853287673742573808098564045781798955240104680633659087107",
+      "0.431853287673742573808098564045781798955240104680633659087112"
+    ],
+    "y_max": [
+      "0.488133940461320833717196763195073648557482110501098164859378",
+      "0.488133940461320833717196763195073648557482110501098164859383"
+    ],
+    "beta_max": [
+      "0.7901250000",
+      "0.7901250000"
+    ]
+  },
+  "refinement": {
+    "transport": 9.074097029326822e-11,
+    "varied": 1.0398459870941679e-10
+  },
+  "sha256": {
+    "experiments/polarized.py": "1ff46609fdfcb8d42050d5318178f870001b452dfcfad901e2b2b07fb1035fbd",
+    "experiments/quartets.py": "bde2e3e79f4d0f655682c7f7c02d8919794aa17540c5a57b5d1e8d511d0cbe49",
+    "experiments/certify.py": "51958b62e1e36829c9fb1ed4da51d6e202d80e4d4a23363d9ec30dfb12bf49b2",
+    "src/trust.py": "784a8d733c8c6420be63391fc6f2ebcc6217729fe5d333c6dc514c2d9c9567fe",
+    "src/graph_drift.py": "86f34949fb832acdcfe7429dc8dbba9e1dc7737f6b5bf30c68a3b1b30b3aaaf0",
+    "src/equilibria.py": "5f7c2368d7157fa7e1920a31ea23abde1a04fa8db68d39fa4973b67429fd493d",
+    "src/network_stability.py": "aeda2be9f764173c89d7832019744e95f64d73c83fbd4ec96bec7b96dac96bb6",
+    "outputs/polarized/paths.csv": "230afb755d80b61e1c504d21f2d57c6eb76f2eb45fb415324c80d6916065d2b0",
+    "outputs/polarized/summary.csv": "f2275c7d74007197fd2a9c04cc5d6a638a030f00477af9b01ecf7a1948ec3496",
+    "outputs/polarized/reference.csv": "2269f7c50af80816b38df33417291005e3af7918337aa72ab9b6caf0b9996b43",
+    "outputs/polarized/branches.csv": "c7187d2cf720c25f4f16c8bd6ebd6e1a050237ebe7ba4c496e6df6013c515e91"
+  }
+}

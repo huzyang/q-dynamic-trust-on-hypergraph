@@ -1,0 +1,37 @@
+{
+  "seed": 874320,
+  "reps": 48,
+  "cases": {
+    "peak": [
+      "equal4",
+      4.231891233272413,
+      [
+        0.6,
+        1.0,
+        1.4
+      ],
+      32
+    ],
+    "delay": [
+      "local3",
+      6.0,
+      [
+        0.8,
+        1.2
+      ],
+      128
+    ]
+  },
+  "numpy": "2.3.5",
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "sha256": {
+    "experiments/composition.py": "7fcf081329aadb7b0770514e38a43b8858a1ed70ab551cfffac925dd27874edf",
+    "experiments/composition_checks.py": "27902f1445253d39c1c7e9caad3fa0c0cd9801fd26d053ae394787d16383a2ba",
+    "experiments/composition_summary.py": "2c603dd28fd2b4707586e9c6c84c7ef064013cabcd888baeb3effa6e70d72312",
+    "experiments/sensitivity.py": "8817515a36a52a19042060f1bdd7fa57bce5330f522b706e1a3cd52f659d4407",
+    "src/trust.py": "784a8d733c8c6420be63391fc6f2ebcc6217729fe5d333c6dc514c2d9c9567fe",
+    "src/composition.py": "73ab0b94ba7daf24a152fbcab4f5a0a9a227437353278c98c04215fb87c12d00",
+    "outputs/composition/checks.csv": "d0af21337d49acb91718084721c4b2914fadc2e83f603b3b4f4a27c2ee6edb66",
+    "outputs/composition/checks_summary.csv": "ceb553cc40ea36ecc713ccdb0d5301a94b0967c86dbd184a8f84225b96c1f7f4"
+  }
+}

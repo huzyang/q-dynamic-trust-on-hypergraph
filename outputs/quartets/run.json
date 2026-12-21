@@ -1,0 +1,34 @@
+{
+  "seed": 826733,
+  "m": 11,
+  "reps": 48,
+  "times": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    12,
+    20,
+    30,
+    40
+  ],
+  "ratios": [
+    0.7,
+    1.0
+  ],
+  "eps": [
+    0.002,
+    0.0005
+  ],
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "numpy": "2.3.5",
+  "sha256": {
+    "src/trust.py": "784a8d733c8c6420be63391fc6f2ebcc6217729fe5d333c6dc514c2d9c9567fe",
+    "src/equilibria.py": "5f7c2368d7157fa7e1920a31ea23abde1a04fa8db68d39fa4973b67429fd493d",
+    "src/graph_drift.py": "86f34949fb832acdcfe7429dc8dbba9e1dc7737f6b5bf30c68a3b1b30b3aaaf0",
+    "experiments/quartets.py": "bde2e3e79f4d0f655682c7f7c02d8919794aa17540c5a57b5d1e8d511d0cbe49",
+    "outputs/equilibria/certificate.json": "3aa1bff61cf26f2f9735aad215943fc79ca668a38796e91151dadff2ccb0942e",
+    "outputs/quartets/paths.csv": "c3100d5750f045696056ac5e6d0412ec9e130b5a1fc265594b3663fb5ed017da"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "seed": 874319,
+  "reps": 32,
+  "design": {
+    "equal1": [
+      1,
+      1,
+      132
+    ],
+    "equal2": [
+      2,
+      2,
+      132
+    ],
+    "equal3": [
+      3,
+      3,
+      132
+    ],
+    "equal4": [
+      4,
+      4,
+      132
+    ],
+    "local1": [
+      1,
+      3,
+      132
+    ],
+    "local3": [
+      3,
+      1,
+      132
+    ],
+    "global1": [
+      2,
+      2,
+      88
+    ],
+    "global2": [
+      2,
+      2,
+      176
+    ]
+  },
+  "tau_i": 1.5,
+  "tau_t": [
+    0.5,
+    3.0,
+    6.0
+  ],
+  "r": 0.6,
+  "w": [
+    0.8,
+    1.0,
+    1.2
+  ],
+  "horizon": 32,
+  "steps": 1600,
+  "threshold": 4.231891233272413,
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "numpy": "2.3.5",
+  "sha256": {
+    "experiments/composition.py": "7fcf081329aadb7b0770514e38a43b8858a1ed70ab551cfffac925dd27874edf",
+    "src/trust.py": "784a8d733c8c6420be63391fc6f2ebcc6217729fe5d333c6dc514c2d9c9567fe",
+    "src/equilibria.py": "5f7c2368d7157fa7e1920a31ea23abde1a04fa8db68d39fa4973b67429fd493d",
+    "src/composition.py": "73ab0b94ba7daf24a152fbcab4f5a0a9a227437353278c98c04215fb87c12d00",
+    "experiments/sensitivity.py": "8817515a36a52a19042060f1bdd7fa57bce5330f522b706e1a3cd52f659d4407",
+    "outputs/composition/graphs.csv": "63ed7f5f8d4478b4f5cf56a0363d3ac830306c34998cf4a94f18609d44320b6b",
+    "outputs/composition/runs.csv": "78584c57d649ca4e77b3e93115120c8a6ff138511b70d65545251839dc00910a",
+    "outputs/composition/reference.csv": "b33624668135d41dd9b928f57a2d318c37c40cdafa30b21af6860379c9109ae4"
+  }
+}

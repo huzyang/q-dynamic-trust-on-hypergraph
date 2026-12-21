@@ -1,0 +1,7 @@
+{
+  "outputs/quartets/run.json": "3a84aea905298cc60b1e1cc88d506402436fef13aeb55fe0488674c09985924a",
+  "outputs/quartets/summary.csv": "be9b86190024ad5a50a739f0adb844e55c0e9fe50b8eeb55a52d5ac235f1730f",
+  "outputs/quartets/spectra.csv": "9cf37f1599bb588eecedf49d6cce5d1006e9a69393bcc01e53387c4dafef0bfa",
+  "experiments/quartets_summary.py": "a6b0eda5ce8eda1a0f8e023f4f169ec6a93808158601a9fb1d75c68f0ac32b30",
+  "src/network_stability.py": "aeda2be9f764173c89d7832019744e95f64d73c83fbd4ec96bec7b96dac96bb6"
+}

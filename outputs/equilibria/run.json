@@ -1,0 +1,17 @@
+{
+  "numpy": "2.3.5",
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "ratio": 0.8540504114956446,
+  "rk4_max_abs_change": 2.9550730959448934e-10,
+  "sha256": {
+    "src/trust.py": "784a8d733c8c6420be63391fc6f2ebcc6217729fe5d333c6dc514c2d9c9567fe",
+    "src/equilibria.py": "5f7c2368d7157fa7e1920a31ea23abde1a04fa8db68d39fa4973b67429fd493d",
+    "experiments/certify.py": "51958b62e1e36829c9fb1ed4da51d6e202d80e4d4a23363d9ec30dfb12bf49b2",
+    "experiments/stability.py": "3c1f6f996fd0f9cd75a21d49e4f9c68eeba12d099180660fd4119f6c6ff6cda7",
+    "outputs/equilibria/response.csv": "ac9ddf675ffe0dec18c9da53b3e7ccba9bd001103c06dd4050b2d906a0712f45",
+    "outputs/equilibria/spectra.csv": "ab00a2b8a0e9efa8fdc068ab1b4dbf92f3503495e8b2cef01a43a17d95b73045",
+    "outputs/equilibria/perturb.csv": "239dac4df647d26717a631b9558f367fc520cb2416c389ce1d1d627cc41a92f8",
+    "outputs/equilibria/cover.csv": "8bcc127761fe971dca6bda0b4da01d8fa2ecbf9b9a20533e2d2f6bc10a6a928f",
+    "outputs/equilibria/certificate.json": "3aa1bff61cf26f2f9735aad215943fc79ca668a38796e91151dadff2ccb0942e"
+  }
+}

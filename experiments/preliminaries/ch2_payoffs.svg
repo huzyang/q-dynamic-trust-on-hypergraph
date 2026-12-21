@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="442" viewBox="0 0 1100 442">
+<style>
+text{font-family:'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#18344b}
+.head{font-size:26px;font-weight:bold}.note{font-size:19px;fill:#4a6276}.label{font-size:21px}.num{font-family:'DejaVu Sans',sans-serif;font-size:24px;font-weight:bold}.action{font-size:19px;font-weight:bold}.inv{fill:#006963}.trust{fill:#894014}
+</style>
+<rect width="1100" height="442" rx="18" fill="#f5f8fb"/>
+<text x="32" y="48" class="head">同一组四个人，只有第二位投资者改变动作</text>
+<text x="1066" y="48" text-anchor="end" class="num">w = 1.5    r = 0.6</text>
+<rect x="26" y="77" width="1048" height="309" rx="14" fill="white"/>
+<g text-anchor="middle" class="label">
+<text x="125" y="119">本轮情形</text><text x="300" y="119" class="inv">投资者 1</text><text x="477" y="119" class="inv">投资者 2</text><text x="655" y="119" class="trust">受托人 1</text><text x="831" y="119" class="trust">受托人 2</text><text x="994" y="119">总产出</text>
+<path d="M46 138H1054 M46 260H1054" fill="none" stroke="#d0dbe5" stroke-width="2"/>
+<rect x="399" y="146" width="156" height="228" rx="16" fill="#e6f5f1"/>
+<text x="125" y="204">一人投资</text>
+<text x="125" y="327">两人投资</text>
+<g class="action inv"><text x="300" y="184">投资</text><text x="477" y="184">不投资</text><text x="300" y="307">投资</text><text x="477" y="307">投资</text></g>
+<g class="action trust"><text x="655" y="184">守信</text><text x="831" y="184">失信</text><text x="655" y="307">守信</text><text x="831" y="307">失信</text></g>
+<g class="num">
+<text x="300" y="226">−0.200</text><text x="477" y="226">0</text><text x="655" y="226">0.30</text><text x="831" y="226">0.50</text><text x="994" y="205">1.0</text>
+<text x="300" y="349">−0.125</text><text x="477" y="349">−0.125</text><text x="655" y="349">0.75</text><text x="831" y="349">1.25</text><text x="994" y="328">2.5</text>
+</g></g>
+<text class="note" x="34" y="422">动作下方为个人净收益。两行是同一组的两种可能情形，不代表连续两轮学习。</text></svg>

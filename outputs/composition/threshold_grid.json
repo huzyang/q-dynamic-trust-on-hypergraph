@@ -1,0 +1,15 @@
+{
+  "stepsize": 0.0001,
+  "gi": 4,
+  "gt": 4,
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "numpy": "2.3.5",
+  "sha256": {
+    "outputs/composition/threshold_grid.csv": "6cc7550de67d7d763abe80580bb2a220491871d66c13f0a4167f4fd24fc2261f",
+    "experiments/threshold_grid.py": "f53920d889e62e112de6de18c1b85cd6bab12e6f5ad99766d683c09ce89b2e5e",
+    "experiments/sensitivity.py": "8817515a36a52a19042060f1bdd7fa57bce5330f522b706e1a3cd52f659d4407",
+    "src/trust.py": "784a8d733c8c6420be63391fc6f2ebcc6217729fe5d333c6dc514c2d9c9567fe",
+    "src/equilibria.py": "5f7c2368d7157fa7e1920a31ea23abde1a04fa8db68d39fa4973b67429fd493d",
+    "src/composition.py": "73ab0b94ba7daf24a152fbcab4f5a0a9a227437353278c98c04215fb87c12d00"
+  }
+}
