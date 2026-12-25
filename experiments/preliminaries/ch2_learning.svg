@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="424" viewBox="0 0 1180 424">
+<title>两位受托人的守信概率如何从同一起点分开</title>
+<desc>两位受托人的初始守信概率均为百分之五十。C1 守信，只有守信的 Q 值增加。C2 失信，只有失信的 Q 值增加。</desc>
+<style>
+text{font-family:'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#18344b;font-size:22px;text-anchor:middle}
+.title{font-weight:bold;font-size:28px;text-anchor:start}
+.cap{font-size:20px;fill:#486175}
+.num{font-family:'DejaVu Sans',sans-serif;font-size:25px}
+.pos{fill:#006963;font-weight:bold}.neg{fill:#9c4815;font-weight:bold}
+</style>
+<rect width="1180" height="424" fill="#f5f8fb" rx="18"/>
+<text class="title" x="32" y="50">同样从 50% 出发，两位受托人的守信概率为何走向不同？</text>
+<rect x="24" y="76" width="1132" height="286" fill="#fff" rx="12"/>
+<g><text x="143" y="116" class="cap">本轮选择</text><text x="328" y="116" class="cap">平均收益</text>
+<text x="518" y="116" class="cap">更新后 Q（守信）</text><text x="732" y="116" class="cap">更新后 Q（失信）</text><text x="997" y="116" class="cap">下轮守信概率</text></g>
+<path d="M44 135H1136 M44 245H1136" stroke="#d6e1e9" stroke-width="2"/>
+<rect x="432" y="156" width="172" height="70" rx="10" fill="#e5f4f0"/>
+<rect x="646" y="266" width="172" height="70" rx="10" fill="#fff0e5"/>
+<text x="143" y="200" class="pos">C₁　守信</text><text x="143" y="310" class="neg">C₂　失信</text>
+<text x="328" y="200" class="num">+0.45</text><text x="328" y="310" class="num">+0.75</text>
+<text x="518" y="200" class="num pos">0.045</text><text x="732" y="200" class="num">0</text>
+<text x="518" y="310" class="num">0</text><text x="732" y="310" class="num neg">0.075</text>
+<path d="M889 207L912 184H898M912 184V198" fill="none" stroke="#006963" stroke-width="4" stroke-linejoin="round"/>
+<path d="M889 290L912 313H898M912 313V299" fill="none" stroke="#9c4815" stroke-width="4" stroke-linejoin="round"/>
+<text x="1022" y="202" class="num pos">51.12%</text><text x="1022" y="312" class="num neg">48.13%</text>
+<text x="590" y="401" class="cap">两人的初始 Q 值均为 0，学习率为 0.1，逆温度为 1。底色标出本轮更新的动作。</text>
+</svg>

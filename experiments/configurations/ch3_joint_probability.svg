@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 524" width="1080" height="524" font-family="Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect width="1080" height="524" fill="#f1f6fa" rx="18"/>
+<text x="540" y="41" font-size="26" font-weight="700" fill="#193951">两组共享受托人时，守信人数怎样一起变化？</text>
+<rect x="16" y="62" width="516" height="444" rx="10" fill="#fff"/>
+<text x="274" y="104" font-size="23" font-weight="700" fill="#006c65">(a)  同一对受托人各选择一次</text>
+<text x="296" y="149" font-size="20" font-weight="500" fill="#47657d">第二组守信人数  h₂</text>
+<text x="84" y="274" font-size="19" font-weight="500" fill="#47657d">第一组</text>
+<text x="84" y="301" font-size="19" font-weight="500" fill="#47657d">守信人数</text>
+<text x="84" y="328" font-size="20" font-weight="500" fill="#47657d">h₁</text>
+<text x="203" y="185" font-size="21" font-weight="700" fill="#193951">0</text>
+<text x="142" y="237" font-size="21" font-weight="700" fill="#193951">0</text>
+<rect x="159" y="196" width="88" height="65" rx="10" fill="#a5e0d7"/>
+<text x="203" y="237" font-size="23" font-weight="700" fill="#193951">1/4</text>
+<rect x="253" y="196" width="88" height="65" rx="10" fill="#f1f5f8"/>
+<text x="297" y="237" font-size="23" font-weight="700" fill="#8295a6">0</text>
+<rect x="347" y="196" width="88" height="65" rx="10" fill="#f1f5f8"/>
+<text x="391" y="237" font-size="23" font-weight="700" fill="#8295a6">0</text>
+<text x="297" y="185" font-size="21" font-weight="700" fill="#193951">1</text>
+<text x="142" y="309" font-size="21" font-weight="700" fill="#193951">1</text>
+<rect x="159" y="268" width="88" height="65" rx="10" fill="#f1f5f8"/>
+<text x="203" y="309" font-size="23" font-weight="700" fill="#8295a6">0</text>
+<rect x="253" y="268" width="88" height="65" rx="10" fill="#006c65"/>
+<text x="297" y="309" font-size="23" font-weight="700" fill="#fff">1/2</text>
+<rect x="347" y="268" width="88" height="65" rx="10" fill="#f1f5f8"/>
+<text x="391" y="309" font-size="23" font-weight="700" fill="#8295a6">0</text>
+<text x="391" y="185" font-size="21" font-weight="700" fill="#193951">2</text>
+<text x="142" y="381" font-size="21" font-weight="700" fill="#193951">2</text>
+<rect x="159" y="340" width="88" height="65" rx="10" fill="#f1f5f8"/>
+<text x="203" y="381" font-size="23" font-weight="700" fill="#8295a6">0</text>
+<rect x="253" y="340" width="88" height="65" rx="10" fill="#f1f5f8"/>
+<text x="297" y="381" font-size="23" font-weight="700" fill="#8295a6">0</text>
+<rect x="347" y="340" width="88" height="65" rx="10" fill="#a5e0d7"/>
+<text x="391" y="381" font-size="23" font-weight="700" fill="#193951">1/4</text>
+<text x="274" y="450" font-size="20" font-weight="700" fill="#006c65">两组守信人数必然相同</text>
+<text x="274" y="482" font-size="19" font-weight="500" fill="#47657d">只有对角线上的三种结果有正概率</text>
+<rect x="548" y="62" width="516" height="444" rx="10" fill="#fff"/>
+<text x="806" y="104" font-size="23" font-weight="700" fill="#ac4a11">(b)  误把两组当作独立抽样</text>
+<text x="828" y="149" font-size="20" font-weight="500" fill="#47657d">第二组守信人数  h₂</text>
+<text x="616" y="274" font-size="19" font-weight="500" fill="#47657d">第一组</text>
+<text x="616" y="301" font-size="19" font-weight="500" fill="#47657d">守信人数</text>
+<text x="616" y="328" font-size="20" font-weight="500" fill="#47657d">h₁</text>
+<text x="735" y="185" font-size="21" font-weight="700" fill="#193951">0</text>
+<text x="674" y="237" font-size="21" font-weight="700" fill="#193951">0</text>
+<rect x="691" y="196" width="88" height="65" rx="10" fill="#eaf0f5"/>
+<text x="735" y="237" font-size="23" font-weight="700" fill="#193951">1/16</text>
+<rect x="785" y="196" width="88" height="65" rx="10" fill="#ffdfc2"/>
+<text x="829" y="237" font-size="23" font-weight="700" fill="#ac4a11">1/8</text>
+<rect x="879" y="196" width="88" height="65" rx="10" fill="#ffdfc2"/>
+<text x="923" y="237" font-size="23" font-weight="700" fill="#ac4a11">1/16</text>
+<text x="829" y="185" font-size="21" font-weight="700" fill="#193951">1</text>
+<text x="674" y="309" font-size="21" font-weight="700" fill="#193951">1</text>
+<rect x="691" y="268" width="88" height="65" rx="10" fill="#ffdfc2"/>
+<text x="735" y="309" font-size="23" font-weight="700" fill="#ac4a11">1/8</text>
+<rect x="785" y="268" width="88" height="65" rx="10" fill="#eaf0f5"/>
+<text x="829" y="309" font-size="23" font-weight="700" fill="#193951">1/4</text>
+<rect x="879" y="268" width="88" height="65" rx="10" fill="#ffdfc2"/>
+<text x="923" y="309" font-size="23" font-weight="700" fill="#ac4a11">1/8</text>
+<text x="923" y="185" font-size="21" font-weight="700" fill="#193951">2</text>
+<text x="674" y="381" font-size="21" font-weight="700" fill="#193951">2</text>
+<rect x="691" y="340" width="88" height="65" rx="10" fill="#ffdfc2"/>
+<text x="735" y="381" font-size="23" font-weight="700" fill="#ac4a11">1/16</text>
+<rect x="785" y="340" width="88" height="65" rx="10" fill="#ffdfc2"/>
+<text x="829" y="381" font-size="23" font-weight="700" fill="#ac4a11">1/8</text>
+<rect x="879" y="340" width="88" height="65" rx="10" fill="#eaf0f5"/>
+<text x="923" y="381" font-size="23" font-weight="700" fill="#193951">1/16</text>
+<text x="806" y="450" font-size="20" font-weight="700" fill="#ac4a11">橙色六格在固定图上都不可能出现</text>
+<text x="806" y="482" font-size="19" font-weight="500" fill="#47657d">错误分给这六格的概率合计为 5/8</text>
+</svg>

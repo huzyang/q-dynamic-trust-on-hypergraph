@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="540" viewBox="0 0 1180 540">
+<style>text{font:22px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#18344b;text-anchor:middle}.title{font-size:27px;font-weight:700}.sub{font-size:19px;fill:#476078}.teal{fill:#006961;font-weight:bold}.rust{fill:#964313;font-weight:bold}.num{font-family:'DejaVu Sans',sans-serif;font-weight:bold}</style>
+<rect width="100%" height="100%" rx="16" fill="#f2f6fa"/>
+<text x="590" y="48" class="title">固定 B₁ 投资，只交换两位受托人的动作</text>
+<rect x="18" y="75" width="562" height="395" rx="10" fill="#fff"/>
+<text x="299" y="118" class="title">情形一　B₂ 与守信者同组</text>
+<text x="288" y="158" class="sub">其他投资者　　 受托人　　  B₁ 的单组收益</text>
+<rect x="40" y="181" width="518" height="70" rx="10" fill="#f2f6fa"/>
+<text x="74" y="225" class="num">e₁</text>
+<text x="172" y="225" class="teal">B₂ 投资</text>
+<text x="311" y="225" class="rust">C₁ 守信</text>
+<text x="481" y="225" class="num">+0.75</text>
+<rect x="40" y="265" width="518" height="70" rx="10" fill="#f2f6fa"/>
+<text x="74" y="309" class="num">e₂</text>
+<text x="172" y="309" class="teal">B₃ 不投资</text>
+<text x="311" y="309" class="rust">C₂ 失信</text>
+<text x="481" y="309" class="num">−1.00</text>
+<text x="298" y="384" class="">构型  ( (1, 1), (0, 0) )</text>
+<text x="298" y="433" class="teal title">B₁ 平均收益  −0.125</text>
+<rect x="600" y="75" width="562" height="395" rx="10" fill="#fff"/>
+<text x="881" y="118" class="title">情形二　B₂ 与失信者同组</text>
+<text x="870" y="158" class="sub">其他投资者　　 受托人　　  B₁ 的单组收益</text>
+<rect x="622" y="181" width="518" height="70" rx="10" fill="#f2f6fa"/>
+<text x="656" y="225" class="num">e₁</text>
+<text x="754" y="225" class="teal">B₂ 投资</text>
+<text x="893" y="225" class="rust">C₁ 失信</text>
+<text x="1063" y="225" class="num">−1.00</text>
+<rect x="622" y="265" width="518" height="70" rx="10" fill="#f2f6fa"/>
+<text x="656" y="309" class="num">e₂</text>
+<text x="754" y="309" class="teal">B₃ 不投资</text>
+<text x="893" y="309" class="rust">C₂ 守信</text>
+<text x="1063" y="309" class="num">+0.60</text>
+<text x="880" y="384" class="">构型  ( (1, 0), (0, 1) )</text>
+<text x="880" y="433" class="teal title">B₁ 平均收益  −0.200</text>
+<text x="590" y="510" class="sub">两种情形的邻居中，均有 1 人投资、1 人守信。图中只画出 B₁ 参加的两组。</text>
+</svg>

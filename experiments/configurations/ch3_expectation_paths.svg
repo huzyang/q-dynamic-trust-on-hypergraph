@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 452" width="1080" height="452" font-family="Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect width="1080" height="452" fill="#f1f6fa" rx="18"/>
+<text x="540" y="44" font-size="27" font-weight="700" fill="#193951">两条精确路径都能算出个人的条件期望收益</text>
+<text x="540" y="84" font-size="21" font-weight="500" fill="#47657d">给定当前 Q 值和焦点动作，每位邻居只抽取一次动作</text>
+<rect x="22" y="110" width="508" height="200" rx="10" fill="#fff"/>
+<text x="276" y="150" font-size="23" font-weight="700" fill="#006c65">路径一　枚举完整构型</text>
+<text x="276" y="193" font-size="21" font-weight="500" fill="#193951">把产生相同构型的动作概率相加</text>
+<text x="276" y="233" font-size="26" font-weight="700" fill="#006c65">↓</text>
+<text x="276" y="276" font-size="21" font-weight="500" fill="#193951">每份构型先算组均收益，再按概率加权</text>
+<rect x="550" y="110" width="508" height="200" rx="10" fill="#fff"/>
+<text x="804" y="150" font-size="23" font-weight="700" fill="#006c65">路径二　逐组计算</text>
+<text x="804" y="193" font-size="21" font-weight="500" fill="#193951">每组分别求投资与守信人数的分布</text>
+<text x="804" y="233" font-size="26" font-weight="700" fill="#006c65">↓</text>
+<text x="804" y="276" font-size="21" font-weight="500" fill="#193951">先算每组期望收益，再对各组取平均</text>
+<rect x="22" y="327" width="1036" height="50" rx="10" fill="#d8eee9"/>
+<text x="540" y="361" font-size="22" font-weight="700" fill="#006c65">两条路径相等，依据是期望的线性性质，无需假设各组独立。</text>
+<text x="540" y="419" font-size="21" font-weight="600" fill="#ac4a11">平均场近似从路径二出发，用角色平均概率代替局部邻居的个人概率。</text>
+</svg>

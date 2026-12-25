@@ -5,7 +5,7 @@ text{font-family:'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#18344b}
 </style>
 <rect width="1100" height="442" rx="18" fill="#f5f8fb"/>
 <text x="32" y="48" class="head">同一组四个人，只有第二位投资者改变动作</text>
-<text x="1066" y="48" text-anchor="end" class="num">w = 1.5    r = 0.6</text>
+<text x="1066" y="48" text-anchor="end" class="num">w = 1.5    λ = 0.6</text>
 <rect x="26" y="77" width="1048" height="309" rx="14" fill="white"/>
 <g text-anchor="middle" class="label">
 <text x="125" y="119">本轮情形</text><text x="300" y="119" class="inv">投资者 1</text><text x="477" y="119" class="inv">投资者 2</text><text x="655" y="119" class="trust">受托人 1</text><text x="831" y="119" class="trust">受托人 2</text><text x="994" y="119">总产出</text>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="542" viewBox="0 0 1200 542">
+<style>text{font:22px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#18344b;text-anchor:middle}.title{font-size:27px;font-weight:700}.sub{font-size:19px;fill:#476078}.teal{fill:#006961;font-weight:bold}.rust{fill:#964313;font-weight:bold}.num{font-family:'DejaVu Sans',sans-serif;font-weight:bold}</style>
+<rect width="100%" height="100%" rx="16" fill="#f2f6fa"/>
+<rect x="16" y="16" width="560" height="510" rx="10" fill="#fff"/>
+<rect x="592" y="16" width="594" height="510" rx="10" fill="#fff"/>
+<text x="296" y="63" class="title">(a)  去掉焦点投资者 B₁</text>
+<text x="884" y="63" class="title">(b)  两组能同时取哪些计数？</text>
+<text x="292" y="109" class="sub">组内只统计其他投资者和受托人的动作</text>
+<text x="894" y="106" class="sub">列对应 e₂ 的 (n₂, h₂)，行对应 e₁ 的 (n₁, h₁)</text>
+<rect x="42" y="145" width="502" height="94" rx="10" fill="#edf5f6"/>
+<text x="80" y="200" class="num">e₁</text>
+<text x="190" y="200" class="teal">B₂ 投资</text>
+<text x="332" y="183" class="rust">C₁ 守信</text>
+<text x="332" y="215" class="rust">C₂ 失信</text>
+<text x="478" y="200" class="num">(1, 1)</text>
+<rect x="42" y="263" width="502" height="94" rx="10" fill="#edf5f6"/>
+<text x="80" y="318" class="num">e₂</text>
+<text x="190" y="318" class="teal">B₃ 不投资</text>
+<text x="332" y="301" class="rust">C₁ 守信</text>
+<text x="332" y="333" class="rust">C₂ 失信</text>
+<text x="478" y="318" class="num">(0, 1)</text>
+<text x="295" y="412" class="">两组共享 C₁ 和 C₂，因此 h₁ = h₂。</text>
+<text x="295" y="466" class="teal">本轮构型为  ( (1, 1), (0, 1) )</text>
+<text x="752" y="150" class="sub">(0, 0)</text>
+<text x="664" y="186" class="sub">(0, 0)</text>
+<rect x="720" y="159" width="64" height="40" rx="5" fill="#b3e2d7"/>
+<rect x="790" y="159" width="64" height="40" rx="5" fill="#b3e2d7"/>
+<rect x="860" y="159" width="64" height="40" rx="5" fill="#edf0f3"/>
+<rect x="930" y="159" width="64" height="40" rx="5" fill="#edf0f3"/>
+<rect x="1000" y="159" width="64" height="40" rx="5" fill="#edf0f3"/>
+<rect x="1070" y="159" width="64" height="40" rx="5" fill="#edf0f3"/>
+<text x="822" y="150" class="sub">(1, 0)</text>
+<text x="664" y="233" class="sub">(1, 0)</text>
+<rect x="720" y="206" width="64" height="40" rx="5" fill="#b3e2d7"/>
+<rect x="790" y="206" width="64" height="40" rx="5" fill="#b3e2d7"/>
+<rect x="860" y="206" width="64" height="40" rx="5" fill="#edf0f3"/>
+<rect x="930" y="206" width="64" height="40" rx="5" fill="#edf0f3"/>
+<rect x="1000" y="206" width="64" height="40" rx="5" fill="#edf0f3"/>
+<rect x="1070" y="206" width="64" height="40" rx="5" fill="#edf0f3"/>
+<text x="892" y="150" class="sub">(0, 1)</text>
+<text x="664" y="280" class="sub">(0, 1)</text>
+<rect x="720" y="253" width="64" height="40" rx="5" fill="#edf0f3"/>
+<rect x="790" y="253" width="64" height="40" rx="5" fill="#edf0f3"/>
+<rect x="860" y="253" width="64" height="40" rx="5" fill="#b3e2d7"/>
+<rect x="930" y="253" width="64" height="40" rx="5" fill="#b3e2d7"/>
+<rect x="1000" y="253" width="64" height="40" rx="5" fill="#edf0f3"/>
+<rect x="1070" y="253" width="64" height="40" rx="5" fill="#edf0f3"/>
+<text x="962" y="150" class="sub">(1, 1)</text>
+<text x="664" y="327" class="sub">(1, 1)</text>
+<rect x="720" y="300" width="64" height="40" rx="5" fill="#edf0f3"/>
+<rect x="790" y="300" width="64" height="40" rx="5" fill="#edf0f3"/>
+<rect x="860" y="300" width="64" height="40" rx="5" fill="#006961"/>
+<circle cx="892" cy="320" r="7" fill="#fff"/><rect x="930" y="300" width="64" height="40" rx="5" fill="#b3e2d7"/>
+<rect x="1000" y="300" width="64" height="40" rx="5" fill="#edf0f3"/>
+<rect x="1070" y="300" width="64" height="40" rx="5" fill="#edf0f3"/>
+<text x="1032" y="150" class="sub">(0, 2)</text>
+<text x="664" y="374" class="sub">(0, 2)</text>
+<rect x="720" y="347" width="64" height="40" rx="5" fill="#edf0f3"/>
+<rect x="790" y="347" width="64" height="40" rx="5" fill="#edf0f3"/>
+<rect x="860" y="347" width="64" height="40" rx="5" fill="#edf0f3"/>
+<rect x="930" y="347" width="64" height="40" rx="5" fill="#edf0f3"/>
+<rect x="1000" y="347" width="64" height="40" rx="5" fill="#b3e2d7"/>
+<rect x="1070" y="347" width="64" height="40" rx="5" fill="#b3e2d7"/>
+<text x="1102" y="150" class="sub">(1, 2)</text>
+<text x="664" y="421" class="sub">(1, 2)</text>
+<rect x="720" y="394" width="64" height="40" rx="5" fill="#edf0f3"/>
+<rect x="790" y="394" width="64" height="40" rx="5" fill="#edf0f3"/>
+<rect x="860" y="394" width="64" height="40" rx="5" fill="#edf0f3"/>
+<rect x="930" y="394" width="64" height="40" rx="5" fill="#edf0f3"/>
+<rect x="1000" y="394" width="64" height="40" rx="5" fill="#b3e2d7"/>
+<rect x="1070" y="394" width="64" height="40" rx="5" fill="#b3e2d7"/>
+<rect x="632" y="469" width="24" height="22" rx="4" fill="#b3e2d7"/>
+<text x="727" y="488" class="sub">可实现 12</text>
+<rect x="811" y="469" width="24" height="22" rx="4" fill="#edf0f3"/>
+<text x="914" y="488" class="sub">不可实现 24</text>
+<rect x="1011" y="469" width="24" height="22" rx="4" fill="#006961"/>
+<text x="1090" y="488" class="sub">本轮</text>
+</svg>
